@@ -1,4 +1,4 @@
-"""
+r"""
 This script imports airport data, that was previously exported by a lua function.
 
 Copy the following lua function into me_map_window.lua and call the function in the
