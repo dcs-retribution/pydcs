@@ -5517,8 +5517,8 @@ weapon_settings_registry = {
             "dimension": "RPM",
         }
     ],
-    # Used by 6 weapon(s): AGM_45A_Shrike_ARM, AGM_45A_Shrike_ARM__LAU_34_, AGM_45B_Shrike_ARM, LAU_118A___AGM_45A_Shrike_ARM, LAU_118A___AGM_45B_Shrike_ARM
-    # ... and 1 more
+    # Used by 8 weapon(s): AGM_45A_Shrike_ARM, AGM_45A_Shrike_ARM__LAU_34_, AGM_45B_Shrike_ARM, AGM_45B_Shrike_ARM__LAU_34_, LAU_118A___AGM_45A_Shrike_ARM
+    # ... and 3 more
     "905ae409": [
         {
             "id": "NFP_rfgu_type",

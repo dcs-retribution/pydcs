@@ -1137,13 +1137,15 @@ class AH_64D_BLK_II(HelicopterType):
     }
 
     property_defaults: Dict[str, Any] = {
+        "LeftEngineResource": 100,
+        "RightEngineResource": 100,
         "PltNVG": True,
         "CpgNVG": True,
-        "FlareBurstCount": 0,
+        "FlareBurstCount": 1,
         "FlareBurstInterval": 0,
         "FlareSalvoCount": 0,
         "FlareSalvoInterval": 0,
-        "FlareProgramDelay": 0,
+        "FlareProgramDelay": 3,
         "OverrideIFF": 0,
         "TrackAirTargets": True,
         "NetCrewControlPriority": 0,
@@ -1154,6 +1156,12 @@ class AH_64D_BLK_II(HelicopterType):
     }
 
     class Properties:
+
+        class LeftEngineResource:
+            id = "LeftEngineResource"
+
+        class RightEngineResource:
+            id = "RightEngineResource"
 
         class PltNVG:
             id = "PltNVG"
@@ -1246,6 +1254,26 @@ class AH_64D_BLK_II(HelicopterType):
             id = "OwnshipCallSign"
 
     properties = {
+        "LeftEngineResource": UnitPropertyDescription(
+            identifier="LeftEngineResource",
+            control="slider",
+            label="Remaining srvc. life (lh engine)",
+            player_only=True,
+            minimum=80,
+            maximum=100,
+            default=100,
+            dimension="%",
+        ),
+        "RightEngineResource": UnitPropertyDescription(
+            identifier="RightEngineResource",
+            control="slider",
+            label="Remaining srvc. life (rh engine)",
+            player_only=True,
+            minimum=80,
+            maximum=100,
+            default=100,
+            dimension="%",
+        ),
         "PltNVG": UnitPropertyDescription(
             identifier="PltNVG",
             control="checkbox",
@@ -1269,7 +1297,7 @@ class AH_64D_BLK_II(HelicopterType):
             control="comboList",
             label="Flare Burst Count",
             player_only=True,
-            default=0,
+            default=1,
             w_ctrl=150,
             values={
                 0: "1",
@@ -1331,7 +1359,7 @@ class AH_64D_BLK_II(HelicopterType):
             control="comboList",
             label="Flare Delay btw. Programs, [sec]",
             player_only=True,
-            default=0,
+            default=3,
             w_ctrl=150,
             values={
                 0: "1",
@@ -1440,6 +1468,7 @@ class AH_64D_BLK_II(HelicopterType):
         M299___3_x_AGM_114K__1_x_AGM_114L_Hellfire__Port = (1, Weapons.M299___3_x_AGM_114K__1_x_AGM_114L_Hellfire__Port)
         M299___Empty_Launcher = (1, Weapons.M299___Empty_Launcher)
         Fuel_tank_230_gal = (1, Weapons.Fuel_tank_230_gal)
+#ERRR {EFT_230GAL_EMPTY}
 
     class Pylon2:
         M261_MK151 = (2, Weapons.M261_MK151)
@@ -1462,6 +1491,7 @@ class AH_64D_BLK_II(HelicopterType):
         M299___3_x_AGM_114K__1_x_AGM_114L_Hellfire__Port = (2, Weapons.M299___3_x_AGM_114K__1_x_AGM_114L_Hellfire__Port)
         M299___Empty_Launcher = (2, Weapons.M299___Empty_Launcher)
         Fuel_tank_230_gal = (2, Weapons.Fuel_tank_230_gal)
+#ERRR {EFT_230GAL_EMPTY}
 
     class Pylon3:
         M261_MK151 = (3, Weapons.M261_MK151)
@@ -1484,6 +1514,7 @@ class AH_64D_BLK_II(HelicopterType):
         M299___3_x_AGM_114K__1_x_AGM_114L_Hellfire__Starboard = (3, Weapons.M299___3_x_AGM_114K__1_x_AGM_114L_Hellfire__Starboard)
         M299___Empty_Launcher = (3, Weapons.M299___Empty_Launcher)
         Fuel_tank_230_gal = (3, Weapons.Fuel_tank_230_gal)
+#ERRR {EFT_230GAL_EMPTY}
 
     class Pylon4:
         M261_MK151 = (4, Weapons.M261_MK151)
@@ -1506,6 +1537,7 @@ class AH_64D_BLK_II(HelicopterType):
         M299___3_x_AGM_114K__1_x_AGM_114L_Hellfire__Starboard = (4, Weapons.M299___3_x_AGM_114K__1_x_AGM_114L_Hellfire__Starboard)
         M299___Empty_Launcher = (4, Weapons.M299___Empty_Launcher)
         Fuel_tank_230_gal = (4, Weapons.Fuel_tank_230_gal)
+#ERRR {EFT_230GAL_EMPTY}
 
     class Pylon5:
         Internal_Auxiliary_Fuel_tank_100_gal_Combo_Pak = (5, Weapons.Internal_Auxiliary_Fuel_tank_100_gal_Combo_Pak)
@@ -1601,6 +1633,7 @@ class CH_47Fbl1(HelicopterType):
 
     property_defaults: Dict[str, Any] = {
         "DustProtectionDevices": False,
+        "ExhaustScreen": False,
         "NetCrewControlPriority": 0,
     }
 
@@ -1608,6 +1641,9 @@ class CH_47Fbl1(HelicopterType):
 
         class DustProtectionDevices:
             id = "DustProtectionDevices"
+
+        class ExhaustScreen:
+            id = "ExhaustScreen"
 
         class NetCrewControlPriority:
             id = "NetCrewControlPriority"
@@ -1623,6 +1659,12 @@ class CH_47Fbl1(HelicopterType):
             identifier="DustProtectionDevices",
             control="checkbox",
             label="EAPS",
+            default=False,
+        ),
+        "ExhaustScreen": UnitPropertyDescription(
+            identifier="ExhaustScreen",
+            control="checkbox",
+            label="IRSS",
             default=False,
         ),
         "NetCrewControlPriority": UnitPropertyDescription(
