@@ -84,6 +84,7 @@ class Russia(Country):
             P14_SR = vehicles.AirDefence.P14_SR
             CHAP_PantsirS1 = vehicles.AirDefence.CHAP_PantsirS1
             CHAP_TorM2 = vehicles.AirDefence.CHAP_TorM2
+            CHAP_Ural4320_ZU232 = vehicles.AirDefence.CHAP_Ural4320_ZU232
             RD_75 = vehicles.AirDefence.RD_75
             ZSU_57_2 = vehicles.AirDefence.ZSU_57_2
 
@@ -128,8 +129,14 @@ class Russia(Country):
             ATZ_5 = vehicles.Unarmed.ATZ_5
             ZIL_135 = vehicles.Unarmed.ZIL_135
             ATZ_60_Maz = vehicles.Unarmed.ATZ_60_Maz
+            ATZ_60_TANK = vehicles.Unarmed.ATZ_60_TANK
             S_75_ZIL = vehicles.Unarmed.S_75_ZIL
+            S_75_Zil_Trailer = vehicles.Unarmed.S_75_Zil_Trailer
             TZ_22_KrAZ = vehicles.Unarmed.TZ_22_KrAZ
+            TZ_22_TANK = vehicles.Unarmed.TZ_22_TANK
+            CHAP_ZIL131 = vehicles.Unarmed.CHAP_ZIL131
+            CHAP_ZIL131_Kung = vehicles.Unarmed.CHAP_ZIL131_Kung
+            CHAP_UralTyphoon = vehicles.Unarmed.CHAP_UralTyphoon
             TugHarlan_drivable = vehicles.Unarmed.TugHarlan_drivable
             B600_drivable = vehicles.Unarmed.B600_drivable
             MJ_1_drivable = vehicles.Unarmed.MJ_1_drivable
@@ -177,6 +184,10 @@ class Russia(Country):
             BRDM_2_malyutka = vehicles.Armor.BRDM_2_malyutka
             CHAP_T90M = vehicles.Armor.CHAP_T90M
             CHAP_BMPT = vehicles.Armor.CHAP_BMPT
+            CHAP_BMP3_ERA = vehicles.Armor.CHAP_BMP3_ERA
+            CHAP_Titan = vehicles.Armor.CHAP_Titan
+            CHAP_Atlet = vehicles.Armor.CHAP_Atlet
+            CHAP_BMD2 = vehicles.Armor.CHAP_BMD2
 
         class MissilesSS:
             Scud_B = vehicles.MissilesSS.Scud_B
@@ -197,9 +208,6 @@ class Russia(Country):
             Coach_cargo_open = vehicles.Carriage.Coach_cargo_open
             Coach_a_platform = vehicles.Carriage.Coach_a_platform
             Coach_a_passenger = vehicles.Carriage.Coach_a_passenger
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
             Boxcartrinity = vehicles.Carriage.Boxcartrinity
             Tankcartrinity = vehicles.Carriage.Tankcartrinity
             Wellcarnsc = vehicles.Carriage.Wellcarnsc
@@ -273,6 +281,7 @@ class Russia(Country):
         vehicles.AirDefence.P14_SR,
         vehicles.AirDefence.CHAP_PantsirS1,
         vehicles.AirDefence.CHAP_TorM2,
+        vehicles.AirDefence.CHAP_Ural4320_ZU232,
         vehicles.AirDefence.RD_75,
         vehicles.AirDefence.ZSU_57_2,
         vehicles.Fortification.Bunker,
@@ -313,8 +322,14 @@ class Russia(Country):
         vehicles.Unarmed.ATZ_5,
         vehicles.Unarmed.ZIL_135,
         vehicles.Unarmed.ATZ_60_Maz,
+        vehicles.Unarmed.ATZ_60_TANK,
         vehicles.Unarmed.S_75_ZIL,
+        vehicles.Unarmed.S_75_Zil_Trailer,
         vehicles.Unarmed.TZ_22_KrAZ,
+        vehicles.Unarmed.TZ_22_TANK,
+        vehicles.Unarmed.CHAP_ZIL131,
+        vehicles.Unarmed.CHAP_ZIL131_Kung,
+        vehicles.Unarmed.CHAP_UralTyphoon,
         vehicles.Unarmed.TugHarlan_drivable,
         vehicles.Unarmed.B600_drivable,
         vehicles.Unarmed.MJ_1_drivable,
@@ -360,6 +375,10 @@ class Russia(Country):
         vehicles.Armor.BRDM_2_malyutka,
         vehicles.Armor.CHAP_T90M,
         vehicles.Armor.CHAP_BMPT,
+        vehicles.Armor.CHAP_BMP3_ERA,
+        vehicles.Armor.CHAP_Titan,
+        vehicles.Armor.CHAP_Atlet,
+        vehicles.Armor.CHAP_BMD2,
         vehicles.MissilesSS.Scud_B,
         vehicles.MissilesSS.CHAP_9K720_HE,
         vehicles.MissilesSS.CHAP_9K720_Cluster,
@@ -374,9 +393,6 @@ class Russia(Country):
         vehicles.Carriage.Coach_cargo_open,
         vehicles.Carriage.Coach_a_platform,
         vehicles.Carriage.Coach_a_passenger,
-        vehicles.Carriage.German_tank_wagon,
-        vehicles.Carriage.German_tank_wagon,
-        vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.Boxcartrinity,
         vehicles.Carriage.Tankcartrinity,
         vehicles.Carriage.Wellcarnsc,
@@ -912,9 +928,12 @@ class Ukraine(Country):
             ATZ_5 = vehicles.Unarmed.ATZ_5
             ZIL_135 = vehicles.Unarmed.ZIL_135
             ATZ_60_Maz = vehicles.Unarmed.ATZ_60_Maz
+            ATZ_60_TANK = vehicles.Unarmed.ATZ_60_TANK
             TZ_22_KrAZ = vehicles.Unarmed.TZ_22_KrAZ
+            TZ_22_TANK = vehicles.Unarmed.TZ_22_TANK
             M978_HEMTT_Tanker = vehicles.Unarmed.M978_HEMTT_Tanker
             CHAP_M1083 = vehicles.Unarmed.CHAP_M1083
+            CHAP_HX77 = vehicles.Unarmed.CHAP_HX77
             TugHarlan_drivable = vehicles.Unarmed.TugHarlan_drivable
             B600_drivable = vehicles.Unarmed.B600_drivable
             MJ_1_drivable = vehicles.Unarmed.MJ_1_drivable
@@ -955,6 +974,8 @@ class Ukraine(Country):
             CHAP_T84OplotM = vehicles.Armor.CHAP_T84OplotM
             CHAP_T64BV = vehicles.Armor.CHAP_T64BV
             T_90 = vehicles.Armor.T_90
+            CHAP_BMP3_ERA = vehicles.Armor.CHAP_BMP3_ERA
+            CHAP_BMD2 = vehicles.Armor.CHAP_BMD2
 
         class MissilesSS:
             Scud_B = vehicles.MissilesSS.Scud_B
@@ -972,8 +993,6 @@ class Ukraine(Country):
             Coach_cargo_open = vehicles.Carriage.Coach_cargo_open
             Coach_a_platform = vehicles.Carriage.Coach_a_platform
             Coach_a_passenger = vehicles.Carriage.Coach_a_passenger
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
             Boxcartrinity = vehicles.Carriage.Boxcartrinity
             Tankcartrinity = vehicles.Carriage.Tankcartrinity
             Wellcarnsc = vehicles.Carriage.Wellcarnsc
@@ -1101,9 +1120,12 @@ class Ukraine(Country):
         vehicles.Unarmed.ATZ_5,
         vehicles.Unarmed.ZIL_135,
         vehicles.Unarmed.ATZ_60_Maz,
+        vehicles.Unarmed.ATZ_60_TANK,
         vehicles.Unarmed.TZ_22_KrAZ,
+        vehicles.Unarmed.TZ_22_TANK,
         vehicles.Unarmed.M978_HEMTT_Tanker,
         vehicles.Unarmed.CHAP_M1083,
+        vehicles.Unarmed.CHAP_HX77,
         vehicles.Unarmed.TugHarlan_drivable,
         vehicles.Unarmed.B600_drivable,
         vehicles.Unarmed.MJ_1_drivable,
@@ -1142,6 +1164,8 @@ class Ukraine(Country):
         vehicles.Armor.CHAP_T84OplotM,
         vehicles.Armor.CHAP_T64BV,
         vehicles.Armor.T_90,
+        vehicles.Armor.CHAP_BMP3_ERA,
+        vehicles.Armor.CHAP_BMD2,
         vehicles.MissilesSS.Scud_B,
         vehicles.Locomotive.Electric_locomotive,
         vehicles.Locomotive.Locomotive,
@@ -1153,8 +1177,6 @@ class Ukraine(Country):
         vehicles.Carriage.Coach_cargo_open,
         vehicles.Carriage.Coach_a_platform,
         vehicles.Carriage.Coach_a_passenger,
-        vehicles.Carriage.German_tank_wagon,
-        vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.Boxcartrinity,
         vehicles.Carriage.Tankcartrinity,
         vehicles.Carriage.Wellcarnsc,
@@ -1554,6 +1576,7 @@ class USA(Country):
             M1A2C_SEP_V3 = vehicles.Armor.M1A2C_SEP_V3
             CHAP_MATV = vehicles.Armor.CHAP_MATV
             CHAP_M1130 = vehicles.Armor.CHAP_M1130
+            CHAP_M1296 = vehicles.Armor.CHAP_M1296
             M4_Sherman = vehicles.Armor.M4_Sherman
             Cromwell_IV = vehicles.Armor.Cromwell_IV
             M4A4_Sherman_FF = vehicles.Armor.M4A4_Sherman_FF
@@ -1697,6 +1720,7 @@ class USA(Country):
         vehicles.Armor.M1A2C_SEP_V3,
         vehicles.Armor.CHAP_MATV,
         vehicles.Armor.CHAP_M1130,
+        vehicles.Armor.CHAP_M1296,
         vehicles.Armor.M4_Sherman,
         vehicles.Armor.Cromwell_IV,
         vehicles.Armor.M4A4_Sherman_FF,
@@ -1777,6 +1801,7 @@ class USA(Country):
         F_14B = planes.F_14B
         F_14A_135_GR = planes.F_14A_135_GR
         F_14A_95_GR = planes.F_14A_95_GR
+        F_14BU = planes.F_14BU
         P_47D_30 = planes.P_47D_30
         P_47D_30bl1 = planes.P_47D_30bl1
         P_47D_40 = planes.P_47D_40
@@ -1797,7 +1822,6 @@ class USA(Country):
         F_4E_45MC = planes.F_4E_45MC
         QF_4E = planes.QF_4E
         F_14A_135_GR_Early = planes.F_14A_135_GR_Early
-        F_14BU = planes.F_14BU
         F4U_1D = planes.F4U_1D
         F4U_1D_CW = planes.F4U_1D_CW
         I_16 = planes.I_16
@@ -1870,6 +1894,7 @@ class USA(Country):
         Plane.F_14B,
         Plane.F_14A_135_GR,
         Plane.F_14A_95_GR,
+        Plane.F_14BU,
         Plane.P_47D_30,
         Plane.P_47D_30bl1,
         Plane.P_47D_40,
@@ -1890,7 +1915,6 @@ class USA(Country):
         Plane.F_4E_45MC,
         Plane.QF_4E,
         Plane.F_14A_135_GR_Early,
-        Plane.F_14BU,
         Plane.F4U_1D,
         Plane.F4U_1D_CW,
         Plane.I_16,
@@ -2689,6 +2713,7 @@ class UK(Country):
             Willys_MB = vehicles.Unarmed.Willys_MB
             Land_Rover_101_FC = vehicles.Unarmed.Land_Rover_101_FC
             Land_Rover_109_S3 = vehicles.Unarmed.Land_Rover_109_S3
+            CHAP_HX77 = vehicles.Unarmed.CHAP_HX77
             TugHarlan_drivable = vehicles.Unarmed.TugHarlan_drivable
             B600_drivable = vehicles.Unarmed.B600_drivable
             MJ_1_drivable = vehicles.Unarmed.MJ_1_drivable
@@ -2789,6 +2814,7 @@ class UK(Country):
         vehicles.Unarmed.Willys_MB,
         vehicles.Unarmed.Land_Rover_101_FC,
         vehicles.Unarmed.Land_Rover_109_S3,
+        vehicles.Unarmed.CHAP_HX77,
         vehicles.Unarmed.TugHarlan_drivable,
         vehicles.Unarmed.B600_drivable,
         vehicles.Unarmed.MJ_1_drivable,
@@ -3803,6 +3829,10 @@ class Germany(Country):
             Ural_4320T = vehicles.Unarmed.Ural_4320T
             ZIL_131_KUNG = vehicles.Unarmed.ZIL_131_KUNG
             ATZ_5 = vehicles.Unarmed.ATZ_5
+            CHAP_HX77 = vehicles.Unarmed.CHAP_HX77
+            CHAP_SLT50_Tractor = vehicles.Unarmed.CHAP_SLT50_Tractor
+            CHAP_SLT50_Trailer = vehicles.Unarmed.CHAP_SLT50_Trailer
+            CHAP_HX81_Tractor = vehicles.Unarmed.CHAP_HX81_Tractor
             TugHarlan_drivable = vehicles.Unarmed.TugHarlan_drivable
             B600_drivable = vehicles.Unarmed.B600_drivable
             MJ_1_drivable = vehicles.Unarmed.MJ_1_drivable
@@ -3977,6 +4007,10 @@ class Germany(Country):
         vehicles.Unarmed.Ural_4320T,
         vehicles.Unarmed.ZIL_131_KUNG,
         vehicles.Unarmed.ATZ_5,
+        vehicles.Unarmed.CHAP_HX77,
+        vehicles.Unarmed.CHAP_SLT50_Tractor,
+        vehicles.Unarmed.CHAP_SLT50_Trailer,
+        vehicles.Unarmed.CHAP_HX81_Tractor,
         vehicles.Unarmed.TugHarlan_drivable,
         vehicles.Unarmed.B600_drivable,
         vehicles.Unarmed.MJ_1_drivable,
@@ -4503,6 +4537,7 @@ class USAFAggressors(Country):
             NASAMS_LN_B = vehicles.AirDefence.NASAMS_LN_B
             NASAMS_LN_C = vehicles.AirDefence.NASAMS_LN_C
             CHAP_TorM2 = vehicles.AirDefence.CHAP_TorM2
+            CHAP_Ural4320_ZU232 = vehicles.AirDefence.CHAP_Ural4320_ZU232
             HEMTT_C_RAM_Phalanx = vehicles.AirDefence.HEMTT_C_RAM_Phalanx
             Gepard = vehicles.AirDefence.Gepard
             CHAP_IRISTSLM_STR = vehicles.AirDefence.CHAP_IRISTSLM_STR
@@ -4511,6 +4546,7 @@ class USAFAggressors(Country):
             Igla_manpad_INS = vehicles.AirDefence.Igla_manpad_INS
             HQ_7_STR_SP = vehicles.AirDefence.HQ_7_STR_SP
             HQ_7_LN_SP = vehicles.AirDefence.HQ_7_LN_SP
+            CHAP_PGZ09 = vehicles.AirDefence.CHAP_PGZ09
             HQ_7_LN_P = vehicles.AirDefence.HQ_7_LN_P
             Type_3_80mm_AA = vehicles.AirDefence.Type_3_80mm_AA
             Type_88_75mm_AA = vehicles.AirDefence.Type_88_75mm_AA
@@ -4570,8 +4606,11 @@ class USAFAggressors(Country):
             ATZ_5 = vehicles.Unarmed.ATZ_5
             ZIL_135 = vehicles.Unarmed.ZIL_135
             ATZ_60_Maz = vehicles.Unarmed.ATZ_60_Maz
+            ATZ_60_TANK = vehicles.Unarmed.ATZ_60_TANK
             S_75_ZIL = vehicles.Unarmed.S_75_ZIL
+            S_75_Zil_Trailer = vehicles.Unarmed.S_75_Zil_Trailer
             TZ_22_KrAZ = vehicles.Unarmed.TZ_22_KrAZ
+            TZ_22_TANK = vehicles.Unarmed.TZ_22_TANK
             GCI_station_MiG29 = vehicles.Unarmed.GCI_station_MiG29
             AA8 = vehicles.Unarmed.AA8
             GPS_Spoofer_Red = vehicles.Unarmed.GPS_Spoofer_Red
@@ -4600,6 +4639,13 @@ class USAFAggressors(Country):
             Predator_GCS = vehicles.Unarmed.Predator_GCS
             Predator_TrojanSpirit = vehicles.Unarmed.Predator_TrojanSpirit
             Tigr_233036 = vehicles.Unarmed.Tigr_233036
+            CHAP_ZIL131 = vehicles.Unarmed.CHAP_ZIL131
+            CHAP_ZIL131_Kung = vehicles.Unarmed.CHAP_ZIL131_Kung
+            CHAP_UralTyphoon = vehicles.Unarmed.CHAP_UralTyphoon
+            CHAP_HX77 = vehicles.Unarmed.CHAP_HX77
+            CHAP_SLT50_Tractor = vehicles.Unarmed.CHAP_SLT50_Tractor
+            CHAP_SLT50_Trailer = vehicles.Unarmed.CHAP_SLT50_Trailer
+            CHAP_HX81_Tractor = vehicles.Unarmed.CHAP_HX81_Tractor
             GD_20 = vehicles.Unarmed.GD_20
             GPS_Spoofer_Blue = vehicles.Unarmed.GPS_Spoofer_Blue
             Type_94_Truck = vehicles.Unarmed.Type_94_Truck
@@ -4641,6 +4687,7 @@ class USAFAggressors(Country):
             T62M = vehicles.Armor.T62M
             T_80B = vehicles.Armor.T_80B
             BRDM_2_malyutka = vehicles.Armor.BRDM_2_malyutka
+            CHAP_BMD2 = vehicles.Armor.CHAP_BMD2
             M4_Sherman = vehicles.Armor.M4_Sherman
             M4A4_Sherman_FF = vehicles.Armor.M4A4_Sherman_FF
             Churchill_VII = vehicles.Armor.Churchill_VII
@@ -4662,6 +4709,7 @@ class USAFAggressors(Country):
             VAB_Mephisto = vehicles.Armor.VAB_Mephisto
             T_90 = vehicles.Armor.T_90
             Chieftain_mk3 = vehicles.Armor.Chieftain_mk3
+            CHAP_BMP3_ERA = vehicles.Armor.CHAP_BMP3_ERA
             AAV7 = vehicles.Armor.AAV7
             Leopard1A3 = vehicles.Armor.Leopard1A3
             Leopard_2 = vehicles.Armor.Leopard_2
@@ -4671,6 +4719,8 @@ class USAFAggressors(Country):
             BTR_82A = vehicles.Armor.BTR_82A
             CHAP_T90M = vehicles.Armor.CHAP_T90M
             CHAP_BMPT = vehicles.Armor.CHAP_BMPT
+            CHAP_Titan = vehicles.Armor.CHAP_Titan
+            CHAP_Atlet = vehicles.Armor.CHAP_Atlet
             M_2_Bradley = vehicles.Armor.M_2_Bradley
             Cobra = vehicles.Armor.Cobra
             LAV_25 = vehicles.Armor.LAV_25
@@ -4680,6 +4730,7 @@ class USAFAggressors(Country):
             Leclerc = vehicles.Armor.Leclerc
             ZBD04A = vehicles.Armor.ZBD04A
             ZTZ96B = vehicles.Armor.ZTZ96B
+            CHAP_ZTQ15 = vehicles.Armor.CHAP_ZTQ15
             TYPE_59 = vehicles.Armor.TYPE_59
             CHAP_FV107 = vehicles.Armor.CHAP_FV107
             M1126_Stryker_ICV = vehicles.Armor.M1126_Stryker_ICV
@@ -4691,6 +4742,7 @@ class USAFAggressors(Country):
             M1134_Stryker_ATGM = vehicles.Armor.M1134_Stryker_ATGM
             M1A2C_SEP_V3 = vehicles.Armor.M1A2C_SEP_V3
             CHAP_M1130 = vehicles.Armor.CHAP_M1130
+            CHAP_M1296 = vehicles.Armor.CHAP_M1296
             CHAP_T84OplotM = vehicles.Armor.CHAP_T84OplotM
             CHAP_T64BV = vehicles.Armor.CHAP_T64BV
             MCV_80 = vehicles.Armor.MCV_80
@@ -4724,9 +4776,6 @@ class USAFAggressors(Country):
             Wellcarnsc = vehicles.Carriage.Wellcarnsc
             DR_50Ton_Flat_Wagon = vehicles.Carriage.DR_50Ton_Flat_Wagon
             German_covered_wagon_G10 = vehicles.Carriage.German_covered_wagon_G10
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
             German_tank_wagon = vehicles.Carriage.German_tank_wagon
             German_tank_wagon = vehicles.Carriage.German_tank_wagon
             German_tank_wagon = vehicles.Carriage.German_tank_wagon
@@ -4878,6 +4927,7 @@ class USAFAggressors(Country):
         vehicles.AirDefence.NASAMS_LN_B,
         vehicles.AirDefence.NASAMS_LN_C,
         vehicles.AirDefence.CHAP_TorM2,
+        vehicles.AirDefence.CHAP_Ural4320_ZU232,
         vehicles.AirDefence.HEMTT_C_RAM_Phalanx,
         vehicles.AirDefence.Gepard,
         vehicles.AirDefence.CHAP_IRISTSLM_STR,
@@ -4886,6 +4936,7 @@ class USAFAggressors(Country):
         vehicles.AirDefence.Igla_manpad_INS,
         vehicles.AirDefence.HQ_7_STR_SP,
         vehicles.AirDefence.HQ_7_LN_SP,
+        vehicles.AirDefence.CHAP_PGZ09,
         vehicles.AirDefence.HQ_7_LN_P,
         vehicles.AirDefence.Type_3_80mm_AA,
         vehicles.AirDefence.Type_88_75mm_AA,
@@ -4941,8 +4992,11 @@ class USAFAggressors(Country):
         vehicles.Unarmed.ATZ_5,
         vehicles.Unarmed.ZIL_135,
         vehicles.Unarmed.ATZ_60_Maz,
+        vehicles.Unarmed.ATZ_60_TANK,
         vehicles.Unarmed.S_75_ZIL,
+        vehicles.Unarmed.S_75_Zil_Trailer,
         vehicles.Unarmed.TZ_22_KrAZ,
+        vehicles.Unarmed.TZ_22_TANK,
         vehicles.Unarmed.GCI_station_MiG29,
         vehicles.Unarmed.AA8,
         vehicles.Unarmed.GPS_Spoofer_Red,
@@ -4971,6 +5025,13 @@ class USAFAggressors(Country):
         vehicles.Unarmed.Predator_GCS,
         vehicles.Unarmed.Predator_TrojanSpirit,
         vehicles.Unarmed.Tigr_233036,
+        vehicles.Unarmed.CHAP_ZIL131,
+        vehicles.Unarmed.CHAP_ZIL131_Kung,
+        vehicles.Unarmed.CHAP_UralTyphoon,
+        vehicles.Unarmed.CHAP_HX77,
+        vehicles.Unarmed.CHAP_SLT50_Tractor,
+        vehicles.Unarmed.CHAP_SLT50_Trailer,
+        vehicles.Unarmed.CHAP_HX81_Tractor,
         vehicles.Unarmed.GD_20,
         vehicles.Unarmed.GPS_Spoofer_Blue,
         vehicles.Unarmed.Type_94_Truck,
@@ -5010,6 +5071,7 @@ class USAFAggressors(Country):
         vehicles.Armor.T62M,
         vehicles.Armor.T_80B,
         vehicles.Armor.BRDM_2_malyutka,
+        vehicles.Armor.CHAP_BMD2,
         vehicles.Armor.M4_Sherman,
         vehicles.Armor.M4A4_Sherman_FF,
         vehicles.Armor.Churchill_VII,
@@ -5031,6 +5093,7 @@ class USAFAggressors(Country):
         vehicles.Armor.VAB_Mephisto,
         vehicles.Armor.T_90,
         vehicles.Armor.Chieftain_mk3,
+        vehicles.Armor.CHAP_BMP3_ERA,
         vehicles.Armor.AAV7,
         vehicles.Armor.Leopard1A3,
         vehicles.Armor.Leopard_2,
@@ -5040,6 +5103,8 @@ class USAFAggressors(Country):
         vehicles.Armor.BTR_82A,
         vehicles.Armor.CHAP_T90M,
         vehicles.Armor.CHAP_BMPT,
+        vehicles.Armor.CHAP_Titan,
+        vehicles.Armor.CHAP_Atlet,
         vehicles.Armor.M_2_Bradley,
         vehicles.Armor.Cobra,
         vehicles.Armor.LAV_25,
@@ -5049,6 +5114,7 @@ class USAFAggressors(Country):
         vehicles.Armor.Leclerc,
         vehicles.Armor.ZBD04A,
         vehicles.Armor.ZTZ96B,
+        vehicles.Armor.CHAP_ZTQ15,
         vehicles.Armor.TYPE_59,
         vehicles.Armor.CHAP_FV107,
         vehicles.Armor.M1126_Stryker_ICV,
@@ -5060,6 +5126,7 @@ class USAFAggressors(Country):
         vehicles.Armor.M1134_Stryker_ATGM,
         vehicles.Armor.M1A2C_SEP_V3,
         vehicles.Armor.CHAP_M1130,
+        vehicles.Armor.CHAP_M1296,
         vehicles.Armor.CHAP_T84OplotM,
         vehicles.Armor.CHAP_T64BV,
         vehicles.Armor.MCV_80,
@@ -5087,9 +5154,6 @@ class USAFAggressors(Country):
         vehicles.Carriage.Wellcarnsc,
         vehicles.Carriage.DR_50Ton_Flat_Wagon,
         vehicles.Carriage.German_covered_wagon_G10,
-        vehicles.Carriage.German_tank_wagon,
-        vehicles.Carriage.German_tank_wagon,
-        vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.German_tank_wagon,
@@ -5239,8 +5303,8 @@ class USAFAggressors(Country):
         F_14B = planes.F_14B
         F_14A_135_GR = planes.F_14A_135_GR
         F_14A_95_GR = planes.F_14A_95_GR
-        F_14A_135_GR_Early = planes.F_14A_135_GR_Early
         F_14BU = planes.F_14BU
+        F_14A_135_GR_Early = planes.F_14A_135_GR_Early
         Tornado_GR4 = planes.Tornado_GR4
         Mirage_F1CG = planes.Mirage_F1CG
         Mirage_F1CK = planes.Mirage_F1CK
@@ -5383,8 +5447,8 @@ class USAFAggressors(Country):
         Plane.F_14B,
         Plane.F_14A_135_GR,
         Plane.F_14A_95_GR,
-        Plane.F_14A_135_GR_Early,
         Plane.F_14BU,
+        Plane.F_14A_135_GR_Early,
         Plane.Tornado_GR4,
         Plane.Mirage_F1CG,
         Plane.Mirage_F1CK,
@@ -8212,6 +8276,7 @@ class Denmark(Country):
         class Unarmed:
             Hummer = vehicles.Unarmed.Hummer
             M_818 = vehicles.Unarmed.M_818
+            CHAP_HX77 = vehicles.Unarmed.CHAP_HX77
             TugHarlan_drivable = vehicles.Unarmed.TugHarlan_drivable
             B600_drivable = vehicles.Unarmed.B600_drivable
             MJ_1_drivable = vehicles.Unarmed.MJ_1_drivable
@@ -8287,6 +8352,7 @@ class Denmark(Country):
         vehicles.Fortification.fire_control,
         vehicles.Unarmed.Hummer,
         vehicles.Unarmed.M_818,
+        vehicles.Unarmed.CHAP_HX77,
         vehicles.Unarmed.TugHarlan_drivable,
         vehicles.Unarmed.B600_drivable,
         vehicles.Unarmed.MJ_1_drivable,
@@ -9219,7 +9285,9 @@ class Georgia(Country):
             Ural_4320T = vehicles.Unarmed.Ural_4320T
             ATZ_5 = vehicles.Unarmed.ATZ_5
             S_75_ZIL = vehicles.Unarmed.S_75_ZIL
+            S_75_Zil_Trailer = vehicles.Unarmed.S_75_Zil_Trailer
             TZ_22_KrAZ = vehicles.Unarmed.TZ_22_KrAZ
+            TZ_22_TANK = vehicles.Unarmed.TZ_22_TANK
             TugHarlan_drivable = vehicles.Unarmed.TugHarlan_drivable
             B600_drivable = vehicles.Unarmed.B600_drivable
             MJ_1_drivable = vehicles.Unarmed.MJ_1_drivable
@@ -9259,8 +9327,6 @@ class Georgia(Country):
             Coach_cargo_open = vehicles.Carriage.Coach_cargo_open
             Coach_a_platform = vehicles.Carriage.Coach_a_platform
             Coach_a_passenger = vehicles.Carriage.Coach_a_passenger
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
             Boxcartrinity = vehicles.Carriage.Boxcartrinity
             Tankcartrinity = vehicles.Carriage.Tankcartrinity
             Wellcarnsc = vehicles.Carriage.Wellcarnsc
@@ -9351,7 +9417,9 @@ class Georgia(Country):
         vehicles.Unarmed.Ural_4320T,
         vehicles.Unarmed.ATZ_5,
         vehicles.Unarmed.S_75_ZIL,
+        vehicles.Unarmed.S_75_Zil_Trailer,
         vehicles.Unarmed.TZ_22_KrAZ,
+        vehicles.Unarmed.TZ_22_TANK,
         vehicles.Unarmed.TugHarlan_drivable,
         vehicles.Unarmed.B600_drivable,
         vehicles.Unarmed.MJ_1_drivable,
@@ -9385,8 +9453,6 @@ class Georgia(Country):
         vehicles.Carriage.Coach_cargo_open,
         vehicles.Carriage.Coach_a_platform,
         vehicles.Carriage.Coach_a_passenger,
-        vehicles.Carriage.German_tank_wagon,
-        vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.Boxcartrinity,
         vehicles.Carriage.Tankcartrinity,
         vehicles.Carriage.Wellcarnsc,
@@ -11482,6 +11548,7 @@ class Australia(Country):
             Predator_TrojanSpirit = vehicles.Unarmed.Predator_TrojanSpirit
             Land_Rover_101_FC = vehicles.Unarmed.Land_Rover_101_FC
             Land_Rover_109_S3 = vehicles.Unarmed.Land_Rover_109_S3
+            CHAP_HX77 = vehicles.Unarmed.CHAP_HX77
             TugHarlan_drivable = vehicles.Unarmed.TugHarlan_drivable
             B600_drivable = vehicles.Unarmed.B600_drivable
             MJ_1_drivable = vehicles.Unarmed.MJ_1_drivable
@@ -11573,6 +11640,7 @@ class Australia(Country):
         vehicles.Unarmed.Predator_TrojanSpirit,
         vehicles.Unarmed.Land_Rover_101_FC,
         vehicles.Unarmed.Land_Rover_109_S3,
+        vehicles.Unarmed.CHAP_HX77,
         vehicles.Unarmed.TugHarlan_drivable,
         vehicles.Unarmed.B600_drivable,
         vehicles.Unarmed.MJ_1_drivable,
@@ -12859,7 +12927,9 @@ class Belarus(Country):
             ATZ_5 = vehicles.Unarmed.ATZ_5
             ZIL_135 = vehicles.Unarmed.ZIL_135
             ATZ_60_Maz = vehicles.Unarmed.ATZ_60_Maz
+            ATZ_60_TANK = vehicles.Unarmed.ATZ_60_TANK
             TZ_22_KrAZ = vehicles.Unarmed.TZ_22_KrAZ
+            TZ_22_TANK = vehicles.Unarmed.TZ_22_TANK
             TugHarlan_drivable = vehicles.Unarmed.TugHarlan_drivable
             B600_drivable = vehicles.Unarmed.B600_drivable
             MJ_1_drivable = vehicles.Unarmed.MJ_1_drivable
@@ -12908,8 +12978,6 @@ class Belarus(Country):
             Coach_cargo_open = vehicles.Carriage.Coach_cargo_open
             Coach_a_platform = vehicles.Carriage.Coach_a_platform
             Coach_a_passenger = vehicles.Carriage.Coach_a_passenger
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
             Boxcartrinity = vehicles.Carriage.Boxcartrinity
             Tankcartrinity = vehicles.Carriage.Tankcartrinity
             Wellcarnsc = vehicles.Carriage.Wellcarnsc
@@ -13012,7 +13080,9 @@ class Belarus(Country):
         vehicles.Unarmed.ATZ_5,
         vehicles.Unarmed.ZIL_135,
         vehicles.Unarmed.ATZ_60_Maz,
+        vehicles.Unarmed.ATZ_60_TANK,
         vehicles.Unarmed.TZ_22_KrAZ,
+        vehicles.Unarmed.TZ_22_TANK,
         vehicles.Unarmed.TugHarlan_drivable,
         vehicles.Unarmed.B600_drivable,
         vehicles.Unarmed.MJ_1_drivable,
@@ -13053,8 +13123,6 @@ class Belarus(Country):
         vehicles.Carriage.Coach_cargo_open,
         vehicles.Carriage.Coach_a_platform,
         vehicles.Carriage.Coach_a_passenger,
-        vehicles.Carriage.German_tank_wagon,
-        vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.Boxcartrinity,
         vehicles.Carriage.Tankcartrinity,
         vehicles.Carriage.Wellcarnsc,
@@ -13377,6 +13445,7 @@ class Bulgaria(Country):
             VAZ_Car = vehicles.Unarmed.VAZ_Car
             ZIL_135 = vehicles.Unarmed.ZIL_135
             ATZ_60_Maz = vehicles.Unarmed.ATZ_60_Maz
+            ATZ_60_TANK = vehicles.Unarmed.ATZ_60_TANK
             TugHarlan_drivable = vehicles.Unarmed.TugHarlan_drivable
             B600_drivable = vehicles.Unarmed.B600_drivable
             MJ_1_drivable = vehicles.Unarmed.MJ_1_drivable
@@ -13430,7 +13499,6 @@ class Bulgaria(Country):
             DRG_Class_86 = vehicles.Locomotive.DRG_Class_86
 
         class Carriage:
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
             Coach_cargo = vehicles.Carriage.Coach_cargo
             Coach_cargo_open = vehicles.Carriage.Coach_cargo_open
             Coach_a_tank_blue = vehicles.Carriage.Coach_a_tank_blue
@@ -13521,6 +13589,7 @@ class Bulgaria(Country):
         vehicles.Unarmed.VAZ_Car,
         vehicles.Unarmed.ZIL_135,
         vehicles.Unarmed.ATZ_60_Maz,
+        vehicles.Unarmed.ATZ_60_TANK,
         vehicles.Unarmed.TugHarlan_drivable,
         vehicles.Unarmed.B600_drivable,
         vehicles.Unarmed.MJ_1_drivable,
@@ -13566,7 +13635,6 @@ class Bulgaria(Country):
         vehicles.Locomotive.Locomotive,
         vehicles.Locomotive.ES44AH,
         vehicles.Locomotive.DRG_Class_86,
-        vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.Coach_cargo,
         vehicles.Carriage.Coach_cargo_open,
         vehicles.Carriage.Coach_a_tank_blue,
@@ -14444,6 +14512,7 @@ class China(Country):
             HL_ZU_23 = vehicles.AirDefence.HL_ZU_23
             SON_9 = vehicles.AirDefence.SON_9
             CHAP_TorM2 = vehicles.AirDefence.CHAP_TorM2
+            CHAP_PGZ09 = vehicles.AirDefence.CHAP_PGZ09
             RD_75 = vehicles.AirDefence.RD_75
             HQ_7_LN_P = vehicles.AirDefence.HQ_7_LN_P
 
@@ -14482,6 +14551,7 @@ class China(Country):
             HL_KORD = vehicles.Armor.HL_KORD
             HL_DSHK = vehicles.Armor.HL_DSHK
             T_34_85 = vehicles.Armor.T_34_85
+            CHAP_ZTQ15 = vehicles.Armor.CHAP_ZTQ15
             TYPE_59 = vehicles.Armor.TYPE_59
 
         class MissilesSS:
@@ -14545,6 +14615,7 @@ class China(Country):
         vehicles.AirDefence.HL_ZU_23,
         vehicles.AirDefence.SON_9,
         vehicles.AirDefence.CHAP_TorM2,
+        vehicles.AirDefence.CHAP_PGZ09,
         vehicles.AirDefence.RD_75,
         vehicles.AirDefence.HQ_7_LN_P,
         vehicles.Fortification.Bunker,
@@ -14577,6 +14648,7 @@ class China(Country):
         vehicles.Armor.HL_KORD,
         vehicles.Armor.HL_DSHK,
         vehicles.Armor.T_34_85,
+        vehicles.Armor.CHAP_ZTQ15,
         vehicles.Armor.TYPE_59,
         vehicles.MissilesSS.hy_launcher,
         vehicles.MissilesSS.Silkworm_SR,
@@ -15357,6 +15429,7 @@ class Egypt(Country):
             M978_HEMTT_Tanker = vehicles.Unarmed.M978_HEMTT_Tanker
             ZIL_135 = vehicles.Unarmed.ZIL_135
             ATZ_60_Maz = vehicles.Unarmed.ATZ_60_Maz
+            ATZ_60_TANK = vehicles.Unarmed.ATZ_60_TANK
             TugHarlan_drivable = vehicles.Unarmed.TugHarlan_drivable
             B600_drivable = vehicles.Unarmed.B600_drivable
             MJ_1_drivable = vehicles.Unarmed.MJ_1_drivable
@@ -15399,7 +15472,6 @@ class Egypt(Country):
             Wellcarnsc = vehicles.Carriage.Wellcarnsc
             Boxcartrinity = vehicles.Carriage.Boxcartrinity
             Tankcartrinity = vehicles.Carriage.Tankcartrinity
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
             Coach_cargo = vehicles.Carriage.Coach_cargo
             Coach_cargo_open = vehicles.Carriage.Coach_cargo_open
             Coach_a_tank_blue = vehicles.Carriage.Coach_a_tank_blue
@@ -15493,6 +15565,7 @@ class Egypt(Country):
         vehicles.Unarmed.M978_HEMTT_Tanker,
         vehicles.Unarmed.ZIL_135,
         vehicles.Unarmed.ATZ_60_Maz,
+        vehicles.Unarmed.ATZ_60_TANK,
         vehicles.Unarmed.TugHarlan_drivable,
         vehicles.Unarmed.B600_drivable,
         vehicles.Unarmed.MJ_1_drivable,
@@ -15527,7 +15600,6 @@ class Egypt(Country):
         vehicles.Carriage.Wellcarnsc,
         vehicles.Carriage.Boxcartrinity,
         vehicles.Carriage.Tankcartrinity,
-        vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.Coach_cargo,
         vehicles.Carriage.Coach_cargo_open,
         vehicles.Carriage.Coach_a_tank_blue,
@@ -17011,6 +17083,7 @@ class Hungary(Country):
             MAZ_6303 = vehicles.Unarmed.MAZ_6303
             Trolley_bus = vehicles.Unarmed.Trolley_bus
             VAZ_Car = vehicles.Unarmed.VAZ_Car
+            CHAP_HX77 = vehicles.Unarmed.CHAP_HX77
             TugHarlan_drivable = vehicles.Unarmed.TugHarlan_drivable
             B600_drivable = vehicles.Unarmed.B600_drivable
             MJ_1_drivable = vehicles.Unarmed.MJ_1_drivable
@@ -17148,6 +17221,7 @@ class Hungary(Country):
         vehicles.Unarmed.MAZ_6303,
         vehicles.Unarmed.Trolley_bus,
         vehicles.Unarmed.VAZ_Car,
+        vehicles.Unarmed.CHAP_HX77,
         vehicles.Unarmed.TugHarlan_drivable,
         vehicles.Unarmed.B600_drivable,
         vehicles.Unarmed.MJ_1_drivable,
@@ -18678,6 +18752,7 @@ class Iraq(Country):
             MaxxPro_MRAP = vehicles.Armor.MaxxPro_MRAP
             BRDM_2_malyutka = vehicles.Armor.BRDM_2_malyutka
             CHAP_MATV = vehicles.Armor.CHAP_MATV
+            CHAP_BMP3_ERA = vehicles.Armor.CHAP_BMP3_ERA
 
         class MissilesSS:
             Scud_B = vehicles.MissilesSS.Scud_B
@@ -18792,6 +18867,7 @@ class Iraq(Country):
         vehicles.Armor.MaxxPro_MRAP,
         vehicles.Armor.BRDM_2_malyutka,
         vehicles.Armor.CHAP_MATV,
+        vehicles.Armor.CHAP_BMP3_ERA,
         vehicles.MissilesSS.Scud_B,
         vehicles.MissilesSS.hy_launcher,
         vehicles.MissilesSS.Silkworm_SR,
@@ -18828,6 +18904,9 @@ class Iraq(Country):
         MiG_29A = planes.MiG_29A
         Su_24M = planes.Su_24M
         Su_25 = planes.Su_25
+        MiG_25RBT = planes.MiG_25RBT
+        MiG_23MLD = planes.MiG_23MLD
+        IL_76MD = planes.IL_76MD
         FW_190A8 = planes.FW_190A8
         Bf_109K_4 = planes.Bf_109K_4
         SpitfireLFMkIX = planes.SpitfireLFMkIX
@@ -18897,6 +18976,9 @@ class Iraq(Country):
         Plane.MiG_29A,
         Plane.Su_24M,
         Plane.Su_25,
+        Plane.MiG_25RBT,
+        Plane.MiG_23MLD,
+        Plane.IL_76MD,
         Plane.FW_190A8,
         Plane.Bf_109K_4,
         Plane.SpitfireLFMkIX,
@@ -19763,7 +19845,9 @@ class Kazakhstan(Country):
             Hummer = vehicles.Unarmed.Hummer
             Tigr_233036 = vehicles.Unarmed.Tigr_233036
             ATZ_60_Maz = vehicles.Unarmed.ATZ_60_Maz
+            ATZ_60_TANK = vehicles.Unarmed.ATZ_60_TANK
             TZ_22_KrAZ = vehicles.Unarmed.TZ_22_KrAZ
+            TZ_22_TANK = vehicles.Unarmed.TZ_22_TANK
             TugHarlan_drivable = vehicles.Unarmed.TugHarlan_drivable
             B600_drivable = vehicles.Unarmed.B600_drivable
             MJ_1_drivable = vehicles.Unarmed.MJ_1_drivable
@@ -19815,8 +19899,6 @@ class Kazakhstan(Country):
             Coach_cargo_open = vehicles.Carriage.Coach_cargo_open
             Coach_a_platform = vehicles.Carriage.Coach_a_platform
             Coach_a_passenger = vehicles.Carriage.Coach_a_passenger
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
             DR_50Ton_Flat_Wagon = vehicles.Carriage.DR_50Ton_Flat_Wagon
             German_covered_wagon_G10 = vehicles.Carriage.German_covered_wagon_G10
             German_tank_wagon = vehicles.Carriage.German_tank_wagon
@@ -19920,7 +20002,9 @@ class Kazakhstan(Country):
         vehicles.Unarmed.Hummer,
         vehicles.Unarmed.Tigr_233036,
         vehicles.Unarmed.ATZ_60_Maz,
+        vehicles.Unarmed.ATZ_60_TANK,
         vehicles.Unarmed.TZ_22_KrAZ,
+        vehicles.Unarmed.TZ_22_TANK,
         vehicles.Unarmed.TugHarlan_drivable,
         vehicles.Unarmed.B600_drivable,
         vehicles.Unarmed.MJ_1_drivable,
@@ -19964,8 +20048,6 @@ class Kazakhstan(Country):
         vehicles.Carriage.Coach_cargo_open,
         vehicles.Carriage.Coach_a_platform,
         vehicles.Carriage.Coach_a_passenger,
-        vehicles.Carriage.German_tank_wagon,
-        vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.DR_50Ton_Flat_Wagon,
         vehicles.Carriage.German_covered_wagon_G10,
         vehicles.Carriage.German_tank_wagon,
@@ -23414,6 +23496,8 @@ class Slovakia(Country):
             Trolley_bus = vehicles.Unarmed.Trolley_bus
             VAZ_Car = vehicles.Unarmed.VAZ_Car
             ATZ_60_Maz = vehicles.Unarmed.ATZ_60_Maz
+            ATZ_60_TANK = vehicles.Unarmed.ATZ_60_TANK
+            CHAP_HX77 = vehicles.Unarmed.CHAP_HX77
             TugHarlan_drivable = vehicles.Unarmed.TugHarlan_drivable
             B600_drivable = vehicles.Unarmed.B600_drivable
             MJ_1_drivable = vehicles.Unarmed.MJ_1_drivable
@@ -23445,7 +23529,6 @@ class Slovakia(Country):
             DRG_Class_86 = vehicles.Locomotive.DRG_Class_86
 
         class Carriage:
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
             Coach_cargo = vehicles.Carriage.Coach_cargo
             Coach_cargo_open = vehicles.Carriage.Coach_cargo_open
             Coach_a_tank_blue = vehicles.Carriage.Coach_a_tank_blue
@@ -23507,6 +23590,8 @@ class Slovakia(Country):
         vehicles.Unarmed.Trolley_bus,
         vehicles.Unarmed.VAZ_Car,
         vehicles.Unarmed.ATZ_60_Maz,
+        vehicles.Unarmed.ATZ_60_TANK,
+        vehicles.Unarmed.CHAP_HX77,
         vehicles.Unarmed.TugHarlan_drivable,
         vehicles.Unarmed.B600_drivable,
         vehicles.Unarmed.MJ_1_drivable,
@@ -23530,7 +23615,6 @@ class Slovakia(Country):
         vehicles.Locomotive.Locomotive,
         vehicles.Locomotive.ES44AH,
         vehicles.Locomotive.DRG_Class_86,
-        vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.Coach_cargo,
         vehicles.Carriage.Coach_cargo_open,
         vehicles.Carriage.Coach_a_tank_blue,
@@ -25823,6 +25907,7 @@ class Vietnam(Country):
         class Unarmed:
             Ural_375 = vehicles.Unarmed.Ural_375
             ATZ_60_Maz = vehicles.Unarmed.ATZ_60_Maz
+            ATZ_60_TANK = vehicles.Unarmed.ATZ_60_TANK
             TugHarlan_drivable = vehicles.Unarmed.TugHarlan_drivable
             B600_drivable = vehicles.Unarmed.B600_drivable
             MJ_1_drivable = vehicles.Unarmed.MJ_1_drivable
@@ -25856,7 +25941,6 @@ class Vietnam(Country):
             DRG_Class_86 = vehicles.Locomotive.DRG_Class_86
 
         class Carriage:
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
             Coach_cargo = vehicles.Carriage.Coach_cargo
             Coach_cargo_open = vehicles.Carriage.Coach_cargo_open
             Coach_a_tank_blue = vehicles.Carriage.Coach_a_tank_blue
@@ -25921,6 +26005,7 @@ class Vietnam(Country):
         vehicles.Fortification.TACAN_beacon,
         vehicles.Unarmed.Ural_375,
         vehicles.Unarmed.ATZ_60_Maz,
+        vehicles.Unarmed.ATZ_60_TANK,
         vehicles.Unarmed.TugHarlan_drivable,
         vehicles.Unarmed.B600_drivable,
         vehicles.Unarmed.MJ_1_drivable,
@@ -25946,7 +26031,6 @@ class Vietnam(Country):
         vehicles.Locomotive.Locomotive,
         vehicles.Locomotive.ES44AH,
         vehicles.Locomotive.DRG_Class_86,
-        vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.Coach_cargo,
         vehicles.Carriage.Coach_cargo_open,
         vehicles.Carriage.Coach_a_tank_blue,
@@ -26318,6 +26402,7 @@ class Venezuela(Country):
         class Unarmed:
             Ural_375 = vehicles.Unarmed.Ural_375
             ATZ_60_Maz = vehicles.Unarmed.ATZ_60_Maz
+            ATZ_60_TANK = vehicles.Unarmed.ATZ_60_TANK
             TugHarlan_drivable = vehicles.Unarmed.TugHarlan_drivable
             B600_drivable = vehicles.Unarmed.B600_drivable
             MJ_1_drivable = vehicles.Unarmed.MJ_1_drivable
@@ -26343,7 +26428,6 @@ class Venezuela(Country):
             DRG_Class_86 = vehicles.Locomotive.DRG_Class_86
 
         class Carriage:
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
             Coach_cargo = vehicles.Carriage.Coach_cargo
             Coach_cargo_open = vehicles.Carriage.Coach_cargo_open
             Coach_a_tank_blue = vehicles.Carriage.Coach_a_tank_blue
@@ -26403,6 +26487,7 @@ class Venezuela(Country):
         vehicles.Fortification.TACAN_beacon,
         vehicles.Unarmed.Ural_375,
         vehicles.Unarmed.ATZ_60_Maz,
+        vehicles.Unarmed.ATZ_60_TANK,
         vehicles.Unarmed.TugHarlan_drivable,
         vehicles.Unarmed.B600_drivable,
         vehicles.Unarmed.MJ_1_drivable,
@@ -26422,7 +26507,6 @@ class Venezuela(Country):
         vehicles.Locomotive.Locomotive,
         vehicles.Locomotive.ES44AH,
         vehicles.Locomotive.DRG_Class_86,
-        vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.Coach_cargo,
         vehicles.Carriage.Coach_cargo_open,
         vehicles.Carriage.Coach_a_tank_blue,
@@ -34312,8 +34396,11 @@ class USSR(Country):
             ATZ_5 = vehicles.Unarmed.ATZ_5
             ZIL_135 = vehicles.Unarmed.ZIL_135
             ATZ_60_Maz = vehicles.Unarmed.ATZ_60_Maz
+            ATZ_60_TANK = vehicles.Unarmed.ATZ_60_TANK
             S_75_ZIL = vehicles.Unarmed.S_75_ZIL
+            S_75_Zil_Trailer = vehicles.Unarmed.S_75_Zil_Trailer
             TZ_22_KrAZ = vehicles.Unarmed.TZ_22_KrAZ
+            TZ_22_TANK = vehicles.Unarmed.TZ_22_TANK
             TugHarlan_drivable = vehicles.Unarmed.TugHarlan_drivable
             B600_drivable = vehicles.Unarmed.B600_drivable
             MJ_1_drivable = vehicles.Unarmed.MJ_1_drivable
@@ -34361,6 +34448,7 @@ class USSR(Country):
             T62M = vehicles.Armor.T62M
             T_80B = vehicles.Armor.T_80B
             BRDM_2_malyutka = vehicles.Armor.BRDM_2_malyutka
+            CHAP_BMD2 = vehicles.Armor.CHAP_BMD2
             M4_Sherman = vehicles.Armor.M4_Sherman
             M4A4_Sherman_FF = vehicles.Armor.M4A4_Sherman_FF
             Churchill_VII = vehicles.Armor.Churchill_VII
@@ -34386,9 +34474,6 @@ class USSR(Country):
             Coach_cargo = vehicles.Carriage.Coach_cargo
             German_covered_wagon_G10 = vehicles.Carriage.German_covered_wagon_G10
             DR_50Ton_Flat_Wagon = vehicles.Carriage.DR_50Ton_Flat_Wagon
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
             German_tank_wagon = vehicles.Carriage.German_tank_wagon
             Boxcartrinity = vehicles.Carriage.Boxcartrinity
             Tankcartrinity = vehicles.Carriage.Tankcartrinity
@@ -34496,8 +34581,11 @@ class USSR(Country):
         vehicles.Unarmed.ATZ_5,
         vehicles.Unarmed.ZIL_135,
         vehicles.Unarmed.ATZ_60_Maz,
+        vehicles.Unarmed.ATZ_60_TANK,
         vehicles.Unarmed.S_75_ZIL,
+        vehicles.Unarmed.S_75_Zil_Trailer,
         vehicles.Unarmed.TZ_22_KrAZ,
+        vehicles.Unarmed.TZ_22_TANK,
         vehicles.Unarmed.TugHarlan_drivable,
         vehicles.Unarmed.B600_drivable,
         vehicles.Unarmed.MJ_1_drivable,
@@ -34543,6 +34631,7 @@ class USSR(Country):
         vehicles.Armor.T62M,
         vehicles.Armor.T_80B,
         vehicles.Armor.BRDM_2_malyutka,
+        vehicles.Armor.CHAP_BMD2,
         vehicles.Armor.M4_Sherman,
         vehicles.Armor.M4A4_Sherman_FF,
         vehicles.Armor.Churchill_VII,
@@ -34562,9 +34651,6 @@ class USSR(Country):
         vehicles.Carriage.Coach_cargo,
         vehicles.Carriage.German_covered_wagon_G10,
         vehicles.Carriage.DR_50Ton_Flat_Wagon,
-        vehicles.Carriage.German_tank_wagon,
-        vehicles.Carriage.German_tank_wagon,
-        vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.Boxcartrinity,
         vehicles.Carriage.Tankcartrinity,
@@ -35417,6 +35503,7 @@ class Algeria(Country):
             ATZ_5 = vehicles.Unarmed.ATZ_5
             ZIL_135 = vehicles.Unarmed.ZIL_135
             ATZ_60_Maz = vehicles.Unarmed.ATZ_60_Maz
+            ATZ_60_TANK = vehicles.Unarmed.ATZ_60_TANK
             TugHarlan_drivable = vehicles.Unarmed.TugHarlan_drivable
             B600_drivable = vehicles.Unarmed.B600_drivable
             MJ_1_drivable = vehicles.Unarmed.MJ_1_drivable
@@ -35443,6 +35530,8 @@ class Algeria(Country):
             T_34_85 = vehicles.Armor.T_34_85
             BTR_60 = vehicles.Armor.BTR_60
             CHAP_BMPT = vehicles.Armor.CHAP_BMPT
+            BMP_3 = vehicles.Armor.BMP_3
+            CHAP_BMP3_ERA = vehicles.Armor.CHAP_BMP3_ERA
 
         class MissilesSS:
             CHAP_9K720_HE = vehicles.MissilesSS.CHAP_9K720_HE
@@ -35455,7 +35544,6 @@ class Algeria(Country):
             DRG_Class_86 = vehicles.Locomotive.DRG_Class_86
 
         class Carriage:
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
             Coach_cargo = vehicles.Carriage.Coach_cargo
             Coach_cargo_open = vehicles.Carriage.Coach_cargo_open
             Coach_a_tank_blue = vehicles.Carriage.Coach_a_tank_blue
@@ -35570,6 +35658,7 @@ class Algeria(Country):
         vehicles.Unarmed.ATZ_5,
         vehicles.Unarmed.ZIL_135,
         vehicles.Unarmed.ATZ_60_Maz,
+        vehicles.Unarmed.ATZ_60_TANK,
         vehicles.Unarmed.TugHarlan_drivable,
         vehicles.Unarmed.B600_drivable,
         vehicles.Unarmed.MJ_1_drivable,
@@ -35594,13 +35683,14 @@ class Algeria(Country):
         vehicles.Armor.T_34_85,
         vehicles.Armor.BTR_60,
         vehicles.Armor.CHAP_BMPT,
+        vehicles.Armor.BMP_3,
+        vehicles.Armor.CHAP_BMP3_ERA,
         vehicles.MissilesSS.CHAP_9K720_HE,
         vehicles.MissilesSS.CHAP_9K720_Cluster,
         vehicles.Locomotive.Electric_locomotive,
         vehicles.Locomotive.Locomotive,
         vehicles.Locomotive.ES44AH,
         vehicles.Locomotive.DRG_Class_86,
-        vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.Coach_cargo,
         vehicles.Carriage.Coach_cargo_open,
         vehicles.Carriage.Coach_a_tank_blue,
@@ -36030,6 +36120,7 @@ class Kuwait(Country):
             HL_KORD = vehicles.Armor.HL_KORD
             HL_DSHK = vehicles.Armor.HL_DSHK
             CHAP_FV101 = vehicles.Armor.CHAP_FV101
+            CHAP_BMP3_ERA = vehicles.Armor.CHAP_BMP3_ERA
 
         class Locomotive:
             Electric_locomotive = vehicles.Locomotive.Electric_locomotive
@@ -36109,6 +36200,7 @@ class Kuwait(Country):
         vehicles.Armor.HL_KORD,
         vehicles.Armor.HL_DSHK,
         vehicles.Armor.CHAP_FV101,
+        vehicles.Armor.CHAP_BMP3_ERA,
         vehicles.Locomotive.Electric_locomotive,
         vehicles.Locomotive.Locomotive,
         vehicles.Locomotive.ES44AH,
@@ -39252,7 +39344,9 @@ class GDR(Country):
             ATZ_5 = vehicles.Unarmed.ATZ_5
             ZIL_135 = vehicles.Unarmed.ZIL_135
             ATZ_60_Maz = vehicles.Unarmed.ATZ_60_Maz
+            ATZ_60_TANK = vehicles.Unarmed.ATZ_60_TANK
             S_75_ZIL = vehicles.Unarmed.S_75_ZIL
+            S_75_Zil_Trailer = vehicles.Unarmed.S_75_Zil_Trailer
             TugHarlan_drivable = vehicles.Unarmed.TugHarlan_drivable
             B600_drivable = vehicles.Unarmed.B600_drivable
             MJ_1_drivable = vehicles.Unarmed.MJ_1_drivable
@@ -39286,8 +39380,6 @@ class GDR(Country):
             DRG_Class_86 = vehicles.Locomotive.DRG_Class_86
 
         class Carriage:
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
             Coach_cargo = vehicles.Carriage.Coach_cargo
             Coach_cargo_open = vehicles.Carriage.Coach_cargo_open
             Coach_a_tank_blue = vehicles.Carriage.Coach_a_tank_blue
@@ -39365,7 +39457,9 @@ class GDR(Country):
         vehicles.Unarmed.ATZ_5,
         vehicles.Unarmed.ZIL_135,
         vehicles.Unarmed.ATZ_60_Maz,
+        vehicles.Unarmed.ATZ_60_TANK,
         vehicles.Unarmed.S_75_ZIL,
+        vehicles.Unarmed.S_75_Zil_Trailer,
         vehicles.Unarmed.TugHarlan_drivable,
         vehicles.Unarmed.B600_drivable,
         vehicles.Unarmed.MJ_1_drivable,
@@ -39391,8 +39485,6 @@ class GDR(Country):
         vehicles.Locomotive.Locomotive,
         vehicles.Locomotive.ES44AH,
         vehicles.Locomotive.DRG_Class_86,
-        vehicles.Carriage.German_tank_wagon,
-        vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.Coach_cargo,
         vehicles.Carriage.Coach_cargo_open,
         vehicles.Carriage.Coach_a_tank_blue,
@@ -40309,6 +40401,7 @@ class CombinedJointTaskForcesBlue(Country):
             NASAMS_LN_B = vehicles.AirDefence.NASAMS_LN_B
             NASAMS_LN_C = vehicles.AirDefence.NASAMS_LN_C
             CHAP_TorM2 = vehicles.AirDefence.CHAP_TorM2
+            CHAP_Ural4320_ZU232 = vehicles.AirDefence.CHAP_Ural4320_ZU232
             HEMTT_C_RAM_Phalanx = vehicles.AirDefence.HEMTT_C_RAM_Phalanx
             Gepard = vehicles.AirDefence.Gepard
             CHAP_IRISTSLM_STR = vehicles.AirDefence.CHAP_IRISTSLM_STR
@@ -40317,6 +40410,7 @@ class CombinedJointTaskForcesBlue(Country):
             Igla_manpad_INS = vehicles.AirDefence.Igla_manpad_INS
             HQ_7_STR_SP = vehicles.AirDefence.HQ_7_STR_SP
             HQ_7_LN_SP = vehicles.AirDefence.HQ_7_LN_SP
+            CHAP_PGZ09 = vehicles.AirDefence.CHAP_PGZ09
             HQ_7_LN_P = vehicles.AirDefence.HQ_7_LN_P
             Type_3_80mm_AA = vehicles.AirDefence.Type_3_80mm_AA
             Type_88_75mm_AA = vehicles.AirDefence.Type_88_75mm_AA
@@ -40376,8 +40470,11 @@ class CombinedJointTaskForcesBlue(Country):
             ATZ_5 = vehicles.Unarmed.ATZ_5
             ZIL_135 = vehicles.Unarmed.ZIL_135
             ATZ_60_Maz = vehicles.Unarmed.ATZ_60_Maz
+            ATZ_60_TANK = vehicles.Unarmed.ATZ_60_TANK
             S_75_ZIL = vehicles.Unarmed.S_75_ZIL
+            S_75_Zil_Trailer = vehicles.Unarmed.S_75_Zil_Trailer
             TZ_22_KrAZ = vehicles.Unarmed.TZ_22_KrAZ
+            TZ_22_TANK = vehicles.Unarmed.TZ_22_TANK
             GCI_station_MiG29 = vehicles.Unarmed.GCI_station_MiG29
             AA8 = vehicles.Unarmed.AA8
             GPS_Spoofer_Red = vehicles.Unarmed.GPS_Spoofer_Red
@@ -40406,6 +40503,13 @@ class CombinedJointTaskForcesBlue(Country):
             Predator_GCS = vehicles.Unarmed.Predator_GCS
             Predator_TrojanSpirit = vehicles.Unarmed.Predator_TrojanSpirit
             Tigr_233036 = vehicles.Unarmed.Tigr_233036
+            CHAP_ZIL131 = vehicles.Unarmed.CHAP_ZIL131
+            CHAP_ZIL131_Kung = vehicles.Unarmed.CHAP_ZIL131_Kung
+            CHAP_UralTyphoon = vehicles.Unarmed.CHAP_UralTyphoon
+            CHAP_HX77 = vehicles.Unarmed.CHAP_HX77
+            CHAP_SLT50_Tractor = vehicles.Unarmed.CHAP_SLT50_Tractor
+            CHAP_SLT50_Trailer = vehicles.Unarmed.CHAP_SLT50_Trailer
+            CHAP_HX81_Tractor = vehicles.Unarmed.CHAP_HX81_Tractor
             GD_20 = vehicles.Unarmed.GD_20
             GPS_Spoofer_Blue = vehicles.Unarmed.GPS_Spoofer_Blue
             Type_94_Truck = vehicles.Unarmed.Type_94_Truck
@@ -40447,6 +40551,7 @@ class CombinedJointTaskForcesBlue(Country):
             T62M = vehicles.Armor.T62M
             T_80B = vehicles.Armor.T_80B
             BRDM_2_malyutka = vehicles.Armor.BRDM_2_malyutka
+            CHAP_BMD2 = vehicles.Armor.CHAP_BMD2
             M4_Sherman = vehicles.Armor.M4_Sherman
             M4A4_Sherman_FF = vehicles.Armor.M4A4_Sherman_FF
             Churchill_VII = vehicles.Armor.Churchill_VII
@@ -40468,6 +40573,7 @@ class CombinedJointTaskForcesBlue(Country):
             VAB_Mephisto = vehicles.Armor.VAB_Mephisto
             T_90 = vehicles.Armor.T_90
             Chieftain_mk3 = vehicles.Armor.Chieftain_mk3
+            CHAP_BMP3_ERA = vehicles.Armor.CHAP_BMP3_ERA
             AAV7 = vehicles.Armor.AAV7
             Leopard1A3 = vehicles.Armor.Leopard1A3
             Leopard_2 = vehicles.Armor.Leopard_2
@@ -40477,6 +40583,8 @@ class CombinedJointTaskForcesBlue(Country):
             BTR_82A = vehicles.Armor.BTR_82A
             CHAP_T90M = vehicles.Armor.CHAP_T90M
             CHAP_BMPT = vehicles.Armor.CHAP_BMPT
+            CHAP_Titan = vehicles.Armor.CHAP_Titan
+            CHAP_Atlet = vehicles.Armor.CHAP_Atlet
             M_2_Bradley = vehicles.Armor.M_2_Bradley
             Cobra = vehicles.Armor.Cobra
             LAV_25 = vehicles.Armor.LAV_25
@@ -40486,6 +40594,7 @@ class CombinedJointTaskForcesBlue(Country):
             Leclerc = vehicles.Armor.Leclerc
             ZBD04A = vehicles.Armor.ZBD04A
             ZTZ96B = vehicles.Armor.ZTZ96B
+            CHAP_ZTQ15 = vehicles.Armor.CHAP_ZTQ15
             TYPE_59 = vehicles.Armor.TYPE_59
             CHAP_FV107 = vehicles.Armor.CHAP_FV107
             M1126_Stryker_ICV = vehicles.Armor.M1126_Stryker_ICV
@@ -40497,6 +40606,7 @@ class CombinedJointTaskForcesBlue(Country):
             M1134_Stryker_ATGM = vehicles.Armor.M1134_Stryker_ATGM
             M1A2C_SEP_V3 = vehicles.Armor.M1A2C_SEP_V3
             CHAP_M1130 = vehicles.Armor.CHAP_M1130
+            CHAP_M1296 = vehicles.Armor.CHAP_M1296
             CHAP_T84OplotM = vehicles.Armor.CHAP_T84OplotM
             CHAP_T64BV = vehicles.Armor.CHAP_T64BV
             MCV_80 = vehicles.Armor.MCV_80
@@ -40530,9 +40640,6 @@ class CombinedJointTaskForcesBlue(Country):
             Wellcarnsc = vehicles.Carriage.Wellcarnsc
             DR_50Ton_Flat_Wagon = vehicles.Carriage.DR_50Ton_Flat_Wagon
             German_covered_wagon_G10 = vehicles.Carriage.German_covered_wagon_G10
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
             German_tank_wagon = vehicles.Carriage.German_tank_wagon
             German_tank_wagon = vehicles.Carriage.German_tank_wagon
             German_tank_wagon = vehicles.Carriage.German_tank_wagon
@@ -40684,6 +40791,7 @@ class CombinedJointTaskForcesBlue(Country):
         vehicles.AirDefence.NASAMS_LN_B,
         vehicles.AirDefence.NASAMS_LN_C,
         vehicles.AirDefence.CHAP_TorM2,
+        vehicles.AirDefence.CHAP_Ural4320_ZU232,
         vehicles.AirDefence.HEMTT_C_RAM_Phalanx,
         vehicles.AirDefence.Gepard,
         vehicles.AirDefence.CHAP_IRISTSLM_STR,
@@ -40692,6 +40800,7 @@ class CombinedJointTaskForcesBlue(Country):
         vehicles.AirDefence.Igla_manpad_INS,
         vehicles.AirDefence.HQ_7_STR_SP,
         vehicles.AirDefence.HQ_7_LN_SP,
+        vehicles.AirDefence.CHAP_PGZ09,
         vehicles.AirDefence.HQ_7_LN_P,
         vehicles.AirDefence.Type_3_80mm_AA,
         vehicles.AirDefence.Type_88_75mm_AA,
@@ -40747,8 +40856,11 @@ class CombinedJointTaskForcesBlue(Country):
         vehicles.Unarmed.ATZ_5,
         vehicles.Unarmed.ZIL_135,
         vehicles.Unarmed.ATZ_60_Maz,
+        vehicles.Unarmed.ATZ_60_TANK,
         vehicles.Unarmed.S_75_ZIL,
+        vehicles.Unarmed.S_75_Zil_Trailer,
         vehicles.Unarmed.TZ_22_KrAZ,
+        vehicles.Unarmed.TZ_22_TANK,
         vehicles.Unarmed.GCI_station_MiG29,
         vehicles.Unarmed.AA8,
         vehicles.Unarmed.GPS_Spoofer_Red,
@@ -40777,6 +40889,13 @@ class CombinedJointTaskForcesBlue(Country):
         vehicles.Unarmed.Predator_GCS,
         vehicles.Unarmed.Predator_TrojanSpirit,
         vehicles.Unarmed.Tigr_233036,
+        vehicles.Unarmed.CHAP_ZIL131,
+        vehicles.Unarmed.CHAP_ZIL131_Kung,
+        vehicles.Unarmed.CHAP_UralTyphoon,
+        vehicles.Unarmed.CHAP_HX77,
+        vehicles.Unarmed.CHAP_SLT50_Tractor,
+        vehicles.Unarmed.CHAP_SLT50_Trailer,
+        vehicles.Unarmed.CHAP_HX81_Tractor,
         vehicles.Unarmed.GD_20,
         vehicles.Unarmed.GPS_Spoofer_Blue,
         vehicles.Unarmed.Type_94_Truck,
@@ -40816,6 +40935,7 @@ class CombinedJointTaskForcesBlue(Country):
         vehicles.Armor.T62M,
         vehicles.Armor.T_80B,
         vehicles.Armor.BRDM_2_malyutka,
+        vehicles.Armor.CHAP_BMD2,
         vehicles.Armor.M4_Sherman,
         vehicles.Armor.M4A4_Sherman_FF,
         vehicles.Armor.Churchill_VII,
@@ -40837,6 +40957,7 @@ class CombinedJointTaskForcesBlue(Country):
         vehicles.Armor.VAB_Mephisto,
         vehicles.Armor.T_90,
         vehicles.Armor.Chieftain_mk3,
+        vehicles.Armor.CHAP_BMP3_ERA,
         vehicles.Armor.AAV7,
         vehicles.Armor.Leopard1A3,
         vehicles.Armor.Leopard_2,
@@ -40846,6 +40967,8 @@ class CombinedJointTaskForcesBlue(Country):
         vehicles.Armor.BTR_82A,
         vehicles.Armor.CHAP_T90M,
         vehicles.Armor.CHAP_BMPT,
+        vehicles.Armor.CHAP_Titan,
+        vehicles.Armor.CHAP_Atlet,
         vehicles.Armor.M_2_Bradley,
         vehicles.Armor.Cobra,
         vehicles.Armor.LAV_25,
@@ -40855,6 +40978,7 @@ class CombinedJointTaskForcesBlue(Country):
         vehicles.Armor.Leclerc,
         vehicles.Armor.ZBD04A,
         vehicles.Armor.ZTZ96B,
+        vehicles.Armor.CHAP_ZTQ15,
         vehicles.Armor.TYPE_59,
         vehicles.Armor.CHAP_FV107,
         vehicles.Armor.M1126_Stryker_ICV,
@@ -40866,6 +40990,7 @@ class CombinedJointTaskForcesBlue(Country):
         vehicles.Armor.M1134_Stryker_ATGM,
         vehicles.Armor.M1A2C_SEP_V3,
         vehicles.Armor.CHAP_M1130,
+        vehicles.Armor.CHAP_M1296,
         vehicles.Armor.CHAP_T84OplotM,
         vehicles.Armor.CHAP_T64BV,
         vehicles.Armor.MCV_80,
@@ -40893,9 +41018,6 @@ class CombinedJointTaskForcesBlue(Country):
         vehicles.Carriage.Wellcarnsc,
         vehicles.Carriage.DR_50Ton_Flat_Wagon,
         vehicles.Carriage.German_covered_wagon_G10,
-        vehicles.Carriage.German_tank_wagon,
-        vehicles.Carriage.German_tank_wagon,
-        vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.German_tank_wagon,
@@ -41045,8 +41167,8 @@ class CombinedJointTaskForcesBlue(Country):
         F_14B = planes.F_14B
         F_14A_135_GR = planes.F_14A_135_GR
         F_14A_95_GR = planes.F_14A_95_GR
-        F_14A_135_GR_Early = planes.F_14A_135_GR_Early
         F_14BU = planes.F_14BU
+        F_14A_135_GR_Early = planes.F_14A_135_GR_Early
         Tornado_GR4 = planes.Tornado_GR4
         Mirage_F1CG = planes.Mirage_F1CG
         Mirage_F1CK = planes.Mirage_F1CK
@@ -41189,8 +41311,8 @@ class CombinedJointTaskForcesBlue(Country):
         Plane.F_14B,
         Plane.F_14A_135_GR,
         Plane.F_14A_95_GR,
-        Plane.F_14A_135_GR_Early,
         Plane.F_14BU,
+        Plane.F_14A_135_GR_Early,
         Plane.Tornado_GR4,
         Plane.Mirage_F1CG,
         Plane.Mirage_F1CK,
@@ -41641,6 +41763,7 @@ class CombinedJointTaskForcesRed(Country):
             NASAMS_LN_B = vehicles.AirDefence.NASAMS_LN_B
             NASAMS_LN_C = vehicles.AirDefence.NASAMS_LN_C
             CHAP_TorM2 = vehicles.AirDefence.CHAP_TorM2
+            CHAP_Ural4320_ZU232 = vehicles.AirDefence.CHAP_Ural4320_ZU232
             HEMTT_C_RAM_Phalanx = vehicles.AirDefence.HEMTT_C_RAM_Phalanx
             Gepard = vehicles.AirDefence.Gepard
             CHAP_IRISTSLM_STR = vehicles.AirDefence.CHAP_IRISTSLM_STR
@@ -41649,6 +41772,7 @@ class CombinedJointTaskForcesRed(Country):
             Igla_manpad_INS = vehicles.AirDefence.Igla_manpad_INS
             HQ_7_STR_SP = vehicles.AirDefence.HQ_7_STR_SP
             HQ_7_LN_SP = vehicles.AirDefence.HQ_7_LN_SP
+            CHAP_PGZ09 = vehicles.AirDefence.CHAP_PGZ09
             HQ_7_LN_P = vehicles.AirDefence.HQ_7_LN_P
             Type_3_80mm_AA = vehicles.AirDefence.Type_3_80mm_AA
             Type_88_75mm_AA = vehicles.AirDefence.Type_88_75mm_AA
@@ -41708,8 +41832,11 @@ class CombinedJointTaskForcesRed(Country):
             ATZ_5 = vehicles.Unarmed.ATZ_5
             ZIL_135 = vehicles.Unarmed.ZIL_135
             ATZ_60_Maz = vehicles.Unarmed.ATZ_60_Maz
+            ATZ_60_TANK = vehicles.Unarmed.ATZ_60_TANK
             S_75_ZIL = vehicles.Unarmed.S_75_ZIL
+            S_75_Zil_Trailer = vehicles.Unarmed.S_75_Zil_Trailer
             TZ_22_KrAZ = vehicles.Unarmed.TZ_22_KrAZ
+            TZ_22_TANK = vehicles.Unarmed.TZ_22_TANK
             GCI_station_MiG29 = vehicles.Unarmed.GCI_station_MiG29
             AA8 = vehicles.Unarmed.AA8
             GPS_Spoofer_Red = vehicles.Unarmed.GPS_Spoofer_Red
@@ -41738,6 +41865,13 @@ class CombinedJointTaskForcesRed(Country):
             Predator_GCS = vehicles.Unarmed.Predator_GCS
             Predator_TrojanSpirit = vehicles.Unarmed.Predator_TrojanSpirit
             Tigr_233036 = vehicles.Unarmed.Tigr_233036
+            CHAP_ZIL131 = vehicles.Unarmed.CHAP_ZIL131
+            CHAP_ZIL131_Kung = vehicles.Unarmed.CHAP_ZIL131_Kung
+            CHAP_UralTyphoon = vehicles.Unarmed.CHAP_UralTyphoon
+            CHAP_HX77 = vehicles.Unarmed.CHAP_HX77
+            CHAP_SLT50_Tractor = vehicles.Unarmed.CHAP_SLT50_Tractor
+            CHAP_SLT50_Trailer = vehicles.Unarmed.CHAP_SLT50_Trailer
+            CHAP_HX81_Tractor = vehicles.Unarmed.CHAP_HX81_Tractor
             GD_20 = vehicles.Unarmed.GD_20
             GPS_Spoofer_Blue = vehicles.Unarmed.GPS_Spoofer_Blue
             Type_94_Truck = vehicles.Unarmed.Type_94_Truck
@@ -41779,6 +41913,7 @@ class CombinedJointTaskForcesRed(Country):
             T62M = vehicles.Armor.T62M
             T_80B = vehicles.Armor.T_80B
             BRDM_2_malyutka = vehicles.Armor.BRDM_2_malyutka
+            CHAP_BMD2 = vehicles.Armor.CHAP_BMD2
             M4_Sherman = vehicles.Armor.M4_Sherman
             M4A4_Sherman_FF = vehicles.Armor.M4A4_Sherman_FF
             Churchill_VII = vehicles.Armor.Churchill_VII
@@ -41800,6 +41935,7 @@ class CombinedJointTaskForcesRed(Country):
             VAB_Mephisto = vehicles.Armor.VAB_Mephisto
             T_90 = vehicles.Armor.T_90
             Chieftain_mk3 = vehicles.Armor.Chieftain_mk3
+            CHAP_BMP3_ERA = vehicles.Armor.CHAP_BMP3_ERA
             AAV7 = vehicles.Armor.AAV7
             Leopard1A3 = vehicles.Armor.Leopard1A3
             Leopard_2 = vehicles.Armor.Leopard_2
@@ -41809,6 +41945,8 @@ class CombinedJointTaskForcesRed(Country):
             BTR_82A = vehicles.Armor.BTR_82A
             CHAP_T90M = vehicles.Armor.CHAP_T90M
             CHAP_BMPT = vehicles.Armor.CHAP_BMPT
+            CHAP_Titan = vehicles.Armor.CHAP_Titan
+            CHAP_Atlet = vehicles.Armor.CHAP_Atlet
             M_2_Bradley = vehicles.Armor.M_2_Bradley
             Cobra = vehicles.Armor.Cobra
             LAV_25 = vehicles.Armor.LAV_25
@@ -41818,6 +41956,7 @@ class CombinedJointTaskForcesRed(Country):
             Leclerc = vehicles.Armor.Leclerc
             ZBD04A = vehicles.Armor.ZBD04A
             ZTZ96B = vehicles.Armor.ZTZ96B
+            CHAP_ZTQ15 = vehicles.Armor.CHAP_ZTQ15
             TYPE_59 = vehicles.Armor.TYPE_59
             CHAP_FV107 = vehicles.Armor.CHAP_FV107
             M1126_Stryker_ICV = vehicles.Armor.M1126_Stryker_ICV
@@ -41829,6 +41968,7 @@ class CombinedJointTaskForcesRed(Country):
             M1134_Stryker_ATGM = vehicles.Armor.M1134_Stryker_ATGM
             M1A2C_SEP_V3 = vehicles.Armor.M1A2C_SEP_V3
             CHAP_M1130 = vehicles.Armor.CHAP_M1130
+            CHAP_M1296 = vehicles.Armor.CHAP_M1296
             CHAP_T84OplotM = vehicles.Armor.CHAP_T84OplotM
             CHAP_T64BV = vehicles.Armor.CHAP_T64BV
             MCV_80 = vehicles.Armor.MCV_80
@@ -41862,9 +42002,6 @@ class CombinedJointTaskForcesRed(Country):
             Wellcarnsc = vehicles.Carriage.Wellcarnsc
             DR_50Ton_Flat_Wagon = vehicles.Carriage.DR_50Ton_Flat_Wagon
             German_covered_wagon_G10 = vehicles.Carriage.German_covered_wagon_G10
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
             German_tank_wagon = vehicles.Carriage.German_tank_wagon
             German_tank_wagon = vehicles.Carriage.German_tank_wagon
             German_tank_wagon = vehicles.Carriage.German_tank_wagon
@@ -42016,6 +42153,7 @@ class CombinedJointTaskForcesRed(Country):
         vehicles.AirDefence.NASAMS_LN_B,
         vehicles.AirDefence.NASAMS_LN_C,
         vehicles.AirDefence.CHAP_TorM2,
+        vehicles.AirDefence.CHAP_Ural4320_ZU232,
         vehicles.AirDefence.HEMTT_C_RAM_Phalanx,
         vehicles.AirDefence.Gepard,
         vehicles.AirDefence.CHAP_IRISTSLM_STR,
@@ -42024,6 +42162,7 @@ class CombinedJointTaskForcesRed(Country):
         vehicles.AirDefence.Igla_manpad_INS,
         vehicles.AirDefence.HQ_7_STR_SP,
         vehicles.AirDefence.HQ_7_LN_SP,
+        vehicles.AirDefence.CHAP_PGZ09,
         vehicles.AirDefence.HQ_7_LN_P,
         vehicles.AirDefence.Type_3_80mm_AA,
         vehicles.AirDefence.Type_88_75mm_AA,
@@ -42079,8 +42218,11 @@ class CombinedJointTaskForcesRed(Country):
         vehicles.Unarmed.ATZ_5,
         vehicles.Unarmed.ZIL_135,
         vehicles.Unarmed.ATZ_60_Maz,
+        vehicles.Unarmed.ATZ_60_TANK,
         vehicles.Unarmed.S_75_ZIL,
+        vehicles.Unarmed.S_75_Zil_Trailer,
         vehicles.Unarmed.TZ_22_KrAZ,
+        vehicles.Unarmed.TZ_22_TANK,
         vehicles.Unarmed.GCI_station_MiG29,
         vehicles.Unarmed.AA8,
         vehicles.Unarmed.GPS_Spoofer_Red,
@@ -42109,6 +42251,13 @@ class CombinedJointTaskForcesRed(Country):
         vehicles.Unarmed.Predator_GCS,
         vehicles.Unarmed.Predator_TrojanSpirit,
         vehicles.Unarmed.Tigr_233036,
+        vehicles.Unarmed.CHAP_ZIL131,
+        vehicles.Unarmed.CHAP_ZIL131_Kung,
+        vehicles.Unarmed.CHAP_UralTyphoon,
+        vehicles.Unarmed.CHAP_HX77,
+        vehicles.Unarmed.CHAP_SLT50_Tractor,
+        vehicles.Unarmed.CHAP_SLT50_Trailer,
+        vehicles.Unarmed.CHAP_HX81_Tractor,
         vehicles.Unarmed.GD_20,
         vehicles.Unarmed.GPS_Spoofer_Blue,
         vehicles.Unarmed.Type_94_Truck,
@@ -42148,6 +42297,7 @@ class CombinedJointTaskForcesRed(Country):
         vehicles.Armor.T62M,
         vehicles.Armor.T_80B,
         vehicles.Armor.BRDM_2_malyutka,
+        vehicles.Armor.CHAP_BMD2,
         vehicles.Armor.M4_Sherman,
         vehicles.Armor.M4A4_Sherman_FF,
         vehicles.Armor.Churchill_VII,
@@ -42169,6 +42319,7 @@ class CombinedJointTaskForcesRed(Country):
         vehicles.Armor.VAB_Mephisto,
         vehicles.Armor.T_90,
         vehicles.Armor.Chieftain_mk3,
+        vehicles.Armor.CHAP_BMP3_ERA,
         vehicles.Armor.AAV7,
         vehicles.Armor.Leopard1A3,
         vehicles.Armor.Leopard_2,
@@ -42178,6 +42329,8 @@ class CombinedJointTaskForcesRed(Country):
         vehicles.Armor.BTR_82A,
         vehicles.Armor.CHAP_T90M,
         vehicles.Armor.CHAP_BMPT,
+        vehicles.Armor.CHAP_Titan,
+        vehicles.Armor.CHAP_Atlet,
         vehicles.Armor.M_2_Bradley,
         vehicles.Armor.Cobra,
         vehicles.Armor.LAV_25,
@@ -42187,6 +42340,7 @@ class CombinedJointTaskForcesRed(Country):
         vehicles.Armor.Leclerc,
         vehicles.Armor.ZBD04A,
         vehicles.Armor.ZTZ96B,
+        vehicles.Armor.CHAP_ZTQ15,
         vehicles.Armor.TYPE_59,
         vehicles.Armor.CHAP_FV107,
         vehicles.Armor.M1126_Stryker_ICV,
@@ -42198,6 +42352,7 @@ class CombinedJointTaskForcesRed(Country):
         vehicles.Armor.M1134_Stryker_ATGM,
         vehicles.Armor.M1A2C_SEP_V3,
         vehicles.Armor.CHAP_M1130,
+        vehicles.Armor.CHAP_M1296,
         vehicles.Armor.CHAP_T84OplotM,
         vehicles.Armor.CHAP_T64BV,
         vehicles.Armor.MCV_80,
@@ -42225,9 +42380,6 @@ class CombinedJointTaskForcesRed(Country):
         vehicles.Carriage.Wellcarnsc,
         vehicles.Carriage.DR_50Ton_Flat_Wagon,
         vehicles.Carriage.German_covered_wagon_G10,
-        vehicles.Carriage.German_tank_wagon,
-        vehicles.Carriage.German_tank_wagon,
-        vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.German_tank_wagon,
@@ -42377,8 +42529,8 @@ class CombinedJointTaskForcesRed(Country):
         F_14B = planes.F_14B
         F_14A_135_GR = planes.F_14A_135_GR
         F_14A_95_GR = planes.F_14A_95_GR
-        F_14A_135_GR_Early = planes.F_14A_135_GR_Early
         F_14BU = planes.F_14BU
+        F_14A_135_GR_Early = planes.F_14A_135_GR_Early
         Tornado_GR4 = planes.Tornado_GR4
         Mirage_F1CG = planes.Mirage_F1CG
         Mirage_F1CK = planes.Mirage_F1CK
@@ -42521,8 +42673,8 @@ class CombinedJointTaskForcesRed(Country):
         Plane.F_14B,
         Plane.F_14A_135_GR,
         Plane.F_14A_95_GR,
-        Plane.F_14A_135_GR_Early,
         Plane.F_14BU,
+        Plane.F_14A_135_GR_Early,
         Plane.Tornado_GR4,
         Plane.Mirage_F1CG,
         Plane.Mirage_F1CK,
@@ -42973,6 +43125,7 @@ class UnitedNationsPeacekeepers(Country):
             NASAMS_LN_B = vehicles.AirDefence.NASAMS_LN_B
             NASAMS_LN_C = vehicles.AirDefence.NASAMS_LN_C
             CHAP_TorM2 = vehicles.AirDefence.CHAP_TorM2
+            CHAP_Ural4320_ZU232 = vehicles.AirDefence.CHAP_Ural4320_ZU232
             HEMTT_C_RAM_Phalanx = vehicles.AirDefence.HEMTT_C_RAM_Phalanx
             Gepard = vehicles.AirDefence.Gepard
             CHAP_IRISTSLM_STR = vehicles.AirDefence.CHAP_IRISTSLM_STR
@@ -42981,6 +43134,7 @@ class UnitedNationsPeacekeepers(Country):
             Igla_manpad_INS = vehicles.AirDefence.Igla_manpad_INS
             HQ_7_STR_SP = vehicles.AirDefence.HQ_7_STR_SP
             HQ_7_LN_SP = vehicles.AirDefence.HQ_7_LN_SP
+            CHAP_PGZ09 = vehicles.AirDefence.CHAP_PGZ09
             HQ_7_LN_P = vehicles.AirDefence.HQ_7_LN_P
             Type_3_80mm_AA = vehicles.AirDefence.Type_3_80mm_AA
             Type_88_75mm_AA = vehicles.AirDefence.Type_88_75mm_AA
@@ -43040,8 +43194,11 @@ class UnitedNationsPeacekeepers(Country):
             ATZ_5 = vehicles.Unarmed.ATZ_5
             ZIL_135 = vehicles.Unarmed.ZIL_135
             ATZ_60_Maz = vehicles.Unarmed.ATZ_60_Maz
+            ATZ_60_TANK = vehicles.Unarmed.ATZ_60_TANK
             S_75_ZIL = vehicles.Unarmed.S_75_ZIL
+            S_75_Zil_Trailer = vehicles.Unarmed.S_75_Zil_Trailer
             TZ_22_KrAZ = vehicles.Unarmed.TZ_22_KrAZ
+            TZ_22_TANK = vehicles.Unarmed.TZ_22_TANK
             GCI_station_MiG29 = vehicles.Unarmed.GCI_station_MiG29
             AA8 = vehicles.Unarmed.AA8
             GPS_Spoofer_Red = vehicles.Unarmed.GPS_Spoofer_Red
@@ -43070,6 +43227,13 @@ class UnitedNationsPeacekeepers(Country):
             Predator_GCS = vehicles.Unarmed.Predator_GCS
             Predator_TrojanSpirit = vehicles.Unarmed.Predator_TrojanSpirit
             Tigr_233036 = vehicles.Unarmed.Tigr_233036
+            CHAP_ZIL131 = vehicles.Unarmed.CHAP_ZIL131
+            CHAP_ZIL131_Kung = vehicles.Unarmed.CHAP_ZIL131_Kung
+            CHAP_UralTyphoon = vehicles.Unarmed.CHAP_UralTyphoon
+            CHAP_HX77 = vehicles.Unarmed.CHAP_HX77
+            CHAP_SLT50_Tractor = vehicles.Unarmed.CHAP_SLT50_Tractor
+            CHAP_SLT50_Trailer = vehicles.Unarmed.CHAP_SLT50_Trailer
+            CHAP_HX81_Tractor = vehicles.Unarmed.CHAP_HX81_Tractor
             GD_20 = vehicles.Unarmed.GD_20
             GPS_Spoofer_Blue = vehicles.Unarmed.GPS_Spoofer_Blue
             Type_94_Truck = vehicles.Unarmed.Type_94_Truck
@@ -43111,6 +43275,7 @@ class UnitedNationsPeacekeepers(Country):
             T62M = vehicles.Armor.T62M
             T_80B = vehicles.Armor.T_80B
             BRDM_2_malyutka = vehicles.Armor.BRDM_2_malyutka
+            CHAP_BMD2 = vehicles.Armor.CHAP_BMD2
             M4_Sherman = vehicles.Armor.M4_Sherman
             M4A4_Sherman_FF = vehicles.Armor.M4A4_Sherman_FF
             Churchill_VII = vehicles.Armor.Churchill_VII
@@ -43132,6 +43297,7 @@ class UnitedNationsPeacekeepers(Country):
             VAB_Mephisto = vehicles.Armor.VAB_Mephisto
             T_90 = vehicles.Armor.T_90
             Chieftain_mk3 = vehicles.Armor.Chieftain_mk3
+            CHAP_BMP3_ERA = vehicles.Armor.CHAP_BMP3_ERA
             AAV7 = vehicles.Armor.AAV7
             Leopard1A3 = vehicles.Armor.Leopard1A3
             Leopard_2 = vehicles.Armor.Leopard_2
@@ -43141,6 +43307,8 @@ class UnitedNationsPeacekeepers(Country):
             BTR_82A = vehicles.Armor.BTR_82A
             CHAP_T90M = vehicles.Armor.CHAP_T90M
             CHAP_BMPT = vehicles.Armor.CHAP_BMPT
+            CHAP_Titan = vehicles.Armor.CHAP_Titan
+            CHAP_Atlet = vehicles.Armor.CHAP_Atlet
             M_2_Bradley = vehicles.Armor.M_2_Bradley
             Cobra = vehicles.Armor.Cobra
             LAV_25 = vehicles.Armor.LAV_25
@@ -43150,6 +43318,7 @@ class UnitedNationsPeacekeepers(Country):
             Leclerc = vehicles.Armor.Leclerc
             ZBD04A = vehicles.Armor.ZBD04A
             ZTZ96B = vehicles.Armor.ZTZ96B
+            CHAP_ZTQ15 = vehicles.Armor.CHAP_ZTQ15
             TYPE_59 = vehicles.Armor.TYPE_59
             CHAP_FV107 = vehicles.Armor.CHAP_FV107
             M1126_Stryker_ICV = vehicles.Armor.M1126_Stryker_ICV
@@ -43161,6 +43330,7 @@ class UnitedNationsPeacekeepers(Country):
             M1134_Stryker_ATGM = vehicles.Armor.M1134_Stryker_ATGM
             M1A2C_SEP_V3 = vehicles.Armor.M1A2C_SEP_V3
             CHAP_M1130 = vehicles.Armor.CHAP_M1130
+            CHAP_M1296 = vehicles.Armor.CHAP_M1296
             CHAP_T84OplotM = vehicles.Armor.CHAP_T84OplotM
             CHAP_T64BV = vehicles.Armor.CHAP_T64BV
             MCV_80 = vehicles.Armor.MCV_80
@@ -43194,9 +43364,6 @@ class UnitedNationsPeacekeepers(Country):
             Wellcarnsc = vehicles.Carriage.Wellcarnsc
             DR_50Ton_Flat_Wagon = vehicles.Carriage.DR_50Ton_Flat_Wagon
             German_covered_wagon_G10 = vehicles.Carriage.German_covered_wagon_G10
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
-            German_tank_wagon = vehicles.Carriage.German_tank_wagon
             German_tank_wagon = vehicles.Carriage.German_tank_wagon
             German_tank_wagon = vehicles.Carriage.German_tank_wagon
             German_tank_wagon = vehicles.Carriage.German_tank_wagon
@@ -43348,6 +43515,7 @@ class UnitedNationsPeacekeepers(Country):
         vehicles.AirDefence.NASAMS_LN_B,
         vehicles.AirDefence.NASAMS_LN_C,
         vehicles.AirDefence.CHAP_TorM2,
+        vehicles.AirDefence.CHAP_Ural4320_ZU232,
         vehicles.AirDefence.HEMTT_C_RAM_Phalanx,
         vehicles.AirDefence.Gepard,
         vehicles.AirDefence.CHAP_IRISTSLM_STR,
@@ -43356,6 +43524,7 @@ class UnitedNationsPeacekeepers(Country):
         vehicles.AirDefence.Igla_manpad_INS,
         vehicles.AirDefence.HQ_7_STR_SP,
         vehicles.AirDefence.HQ_7_LN_SP,
+        vehicles.AirDefence.CHAP_PGZ09,
         vehicles.AirDefence.HQ_7_LN_P,
         vehicles.AirDefence.Type_3_80mm_AA,
         vehicles.AirDefence.Type_88_75mm_AA,
@@ -43411,8 +43580,11 @@ class UnitedNationsPeacekeepers(Country):
         vehicles.Unarmed.ATZ_5,
         vehicles.Unarmed.ZIL_135,
         vehicles.Unarmed.ATZ_60_Maz,
+        vehicles.Unarmed.ATZ_60_TANK,
         vehicles.Unarmed.S_75_ZIL,
+        vehicles.Unarmed.S_75_Zil_Trailer,
         vehicles.Unarmed.TZ_22_KrAZ,
+        vehicles.Unarmed.TZ_22_TANK,
         vehicles.Unarmed.GCI_station_MiG29,
         vehicles.Unarmed.AA8,
         vehicles.Unarmed.GPS_Spoofer_Red,
@@ -43441,6 +43613,13 @@ class UnitedNationsPeacekeepers(Country):
         vehicles.Unarmed.Predator_GCS,
         vehicles.Unarmed.Predator_TrojanSpirit,
         vehicles.Unarmed.Tigr_233036,
+        vehicles.Unarmed.CHAP_ZIL131,
+        vehicles.Unarmed.CHAP_ZIL131_Kung,
+        vehicles.Unarmed.CHAP_UralTyphoon,
+        vehicles.Unarmed.CHAP_HX77,
+        vehicles.Unarmed.CHAP_SLT50_Tractor,
+        vehicles.Unarmed.CHAP_SLT50_Trailer,
+        vehicles.Unarmed.CHAP_HX81_Tractor,
         vehicles.Unarmed.GD_20,
         vehicles.Unarmed.GPS_Spoofer_Blue,
         vehicles.Unarmed.Type_94_Truck,
@@ -43480,6 +43659,7 @@ class UnitedNationsPeacekeepers(Country):
         vehicles.Armor.T62M,
         vehicles.Armor.T_80B,
         vehicles.Armor.BRDM_2_malyutka,
+        vehicles.Armor.CHAP_BMD2,
         vehicles.Armor.M4_Sherman,
         vehicles.Armor.M4A4_Sherman_FF,
         vehicles.Armor.Churchill_VII,
@@ -43501,6 +43681,7 @@ class UnitedNationsPeacekeepers(Country):
         vehicles.Armor.VAB_Mephisto,
         vehicles.Armor.T_90,
         vehicles.Armor.Chieftain_mk3,
+        vehicles.Armor.CHAP_BMP3_ERA,
         vehicles.Armor.AAV7,
         vehicles.Armor.Leopard1A3,
         vehicles.Armor.Leopard_2,
@@ -43510,6 +43691,8 @@ class UnitedNationsPeacekeepers(Country):
         vehicles.Armor.BTR_82A,
         vehicles.Armor.CHAP_T90M,
         vehicles.Armor.CHAP_BMPT,
+        vehicles.Armor.CHAP_Titan,
+        vehicles.Armor.CHAP_Atlet,
         vehicles.Armor.M_2_Bradley,
         vehicles.Armor.Cobra,
         vehicles.Armor.LAV_25,
@@ -43519,6 +43702,7 @@ class UnitedNationsPeacekeepers(Country):
         vehicles.Armor.Leclerc,
         vehicles.Armor.ZBD04A,
         vehicles.Armor.ZTZ96B,
+        vehicles.Armor.CHAP_ZTQ15,
         vehicles.Armor.TYPE_59,
         vehicles.Armor.CHAP_FV107,
         vehicles.Armor.M1126_Stryker_ICV,
@@ -43530,6 +43714,7 @@ class UnitedNationsPeacekeepers(Country):
         vehicles.Armor.M1134_Stryker_ATGM,
         vehicles.Armor.M1A2C_SEP_V3,
         vehicles.Armor.CHAP_M1130,
+        vehicles.Armor.CHAP_M1296,
         vehicles.Armor.CHAP_T84OplotM,
         vehicles.Armor.CHAP_T64BV,
         vehicles.Armor.MCV_80,
@@ -43557,9 +43742,6 @@ class UnitedNationsPeacekeepers(Country):
         vehicles.Carriage.Wellcarnsc,
         vehicles.Carriage.DR_50Ton_Flat_Wagon,
         vehicles.Carriage.German_covered_wagon_G10,
-        vehicles.Carriage.German_tank_wagon,
-        vehicles.Carriage.German_tank_wagon,
-        vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.German_tank_wagon,
         vehicles.Carriage.German_tank_wagon,
@@ -43709,8 +43891,8 @@ class UnitedNationsPeacekeepers(Country):
         F_14B = planes.F_14B
         F_14A_135_GR = planes.F_14A_135_GR
         F_14A_95_GR = planes.F_14A_95_GR
-        F_14A_135_GR_Early = planes.F_14A_135_GR_Early
         F_14BU = planes.F_14BU
+        F_14A_135_GR_Early = planes.F_14A_135_GR_Early
         Tornado_GR4 = planes.Tornado_GR4
         Mirage_F1CG = planes.Mirage_F1CG
         Mirage_F1CK = planes.Mirage_F1CK
@@ -43853,8 +44035,8 @@ class UnitedNationsPeacekeepers(Country):
         Plane.F_14B,
         Plane.F_14A_135_GR,
         Plane.F_14A_95_GR,
-        Plane.F_14A_135_GR_Early,
         Plane.F_14BU,
+        Plane.F_14A_135_GR_Early,
         Plane.Tornado_GR4,
         Plane.Mirage_F1CG,
         Plane.Mirage_F1CK,
@@ -48112,6 +48294,7 @@ class NewZealand(Country):
             M978_HEMTT_Tanker = vehicles.Unarmed.M978_HEMTT_Tanker
             Hummer = vehicles.Unarmed.Hummer
             Land_Rover_109_S3 = vehicles.Unarmed.Land_Rover_109_S3
+            CHAP_HX77 = vehicles.Unarmed.CHAP_HX77
             TugHarlan_drivable = vehicles.Unarmed.TugHarlan_drivable
             B600_drivable = vehicles.Unarmed.B600_drivable
             MJ_1_drivable = vehicles.Unarmed.MJ_1_drivable
@@ -48190,6 +48373,7 @@ class NewZealand(Country):
         vehicles.Unarmed.M978_HEMTT_Tanker,
         vehicles.Unarmed.Hummer,
         vehicles.Unarmed.Land_Rover_109_S3,
+        vehicles.Unarmed.CHAP_HX77,
         vehicles.Unarmed.TugHarlan_drivable,
         vehicles.Unarmed.B600_drivable,
         vehicles.Unarmed.MJ_1_drivable,
