@@ -137,8 +137,7 @@ class FlyingType(UnitType):
     @staticmethod
     def _unknown_payload_global(payload_path: Path):
         # DCS evaluates an undefined global as nil, so an unknown task name in a
-        # payload file (e.g. the `GAI` typo in the stock F-104G payloads) is ignored
-        # in game. Do the same instead of failing to load every payload.
+        # payload file is ignored in game. Do the same instead of failing to load every payload.
         def lookup(name: str) -> None:
             logging.getLogger("pydcs").warning(
                 "Unknown name %s in %s, treating it as nil", name, payload_path
