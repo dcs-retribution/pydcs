@@ -113,7 +113,7 @@ def test_payload_unknown_global_is_nil(tmp_path: Path) -> None:
                     ["pylons"] = {},
                     ["tasks"] = {
                         [1] = Intercept,
-                        [2] = GAI,
+                        [2] = FOO,
                     },
                 },
             },
