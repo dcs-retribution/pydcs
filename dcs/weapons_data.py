@@ -5021,6 +5021,16 @@ class Weapons:
         "name": "Lantirn Target Pod",
         "weight": 200,
     }
+    LEFT_TIP_TANK_F104 = {
+        "clsid": "LEFT_TIP_TANK_F104",
+        "name": "Tip Fuel Tank (1105 lb usable)",
+        "weight": 605.7,
+    }
+    LEFT_TIP_TANK_F104_EMPTY = {
+        "clsid": "LEFT_TIP_TANK_F104_EMPTY",
+        "name": "Tip Fuel Tank (1105 lb usable) [Empty]",
+        "weight": 104.5,
+    }
     LR_25___25_x_UnGd_Rkts__50_mm_ARF_8_M3_API = {
         "clsid": "{LR25_ARF8M3_API}",
         "name": "LR-25 - 25 x UnGd Rkts, 50 mm ARF-8/M3 API",
@@ -6648,6 +6658,16 @@ class Weapons:
         "name": "RPL201 Pylon Fuel Tank (2310 l usable) [Empty]",
         "weight": 265,
     }
+    PYLON_TANK_F104 = {
+        "clsid": "PYLON_TANK_F104",
+        "name": "Underwing Fuel Tank (1267 lb usable)",
+        "weight": 655.4,
+    }
+    PYLON_TANK_F104_EMPTY = {
+        "clsid": "PYLON_TANK_F104_EMPTY",
+        "name": "Underwing Fuel Tank (1267 lb usable) [Empty]",
+        "weight": 80.9,
+    }
     P_50T___50kg_Practice_Bomb_LD = {
         "clsid": "{P-50T}",
         "name": "P-50T - 50kg Practice Bomb LD",
@@ -6786,6 +6806,16 @@ class Weapons:
         "clsid": "{RB75T}",
         "name": "Rb-75T (AGM-65A Maverick) (TV ASM Lg HE Whd)",
         "weight": 332.6,
+    }
+    RIGHT_TIP_TANK_F104 = {
+        "clsid": "RIGHT_TIP_TANK_F104",
+        "name": "Tip Fuel Tank (1105 lb usable)",
+        "weight": 605.7,
+    }
+    RIGHT_TIP_TANK_F104_EMPTY = {
+        "clsid": "RIGHT_TIP_TANK_F104_EMPTY",
+        "name": "Tip Fuel Tank (1105 lb usable) [Empty]",
+        "weight": 104.5,
     }
     RKL609_ECM_Pod__Left_ = {
         "clsid": "{RKL609_L}",
@@ -7890,6 +7920,11 @@ class Weapons:
         "clsid": "{GD_F100_ZELL}",
         "name": "ZELL Booster",
         "weight": 800,
+    }
+    ZELL_ROCKET_F104 = {
+        "clsid": "ZELL_ROCKET_F104",
+        "name": "RS-B 202 solid fuel rocket",
+        "weight": 1900,
     }
     _100_gal__Drop_Tank = {
         "clsid": "{MOSQUITO_100GAL_SLIPPER_TANK}",
@@ -12319,6 +12354,8 @@ weapon_ids = {
     "{907D835F-E650-4154-BAFD-C656882555C0}": Weapons.LAU_88___3_x_AGM_65K___Maverick_K__CCD_Imp_ASM_,
     "{CAAC1CFD-6745-416B-AFA4-CB57414856D0}": Weapons.Lantirn_F_16,
     "{D1744B93-2A8A-4C4D-B004-7A09CD8C8F3F}": Weapons.Lantirn_Target_Pod,
+    "LEFT_TIP_TANK_F104": Weapons.LEFT_TIP_TANK_F104,
+    "LEFT_TIP_TANK_F104_EMPTY": Weapons.LEFT_TIP_TANK_F104_EMPTY,
     "{LR25_ARF8M3_API}": Weapons.LR_25___25_x_UnGd_Rkts__50_mm_ARF_8_M3_API,
     "{LR25_ARF8M3_HEI}": Weapons.LR_25___25_x_UnGd_Rkts__50_mm_ARF_8_M3_HEI_Heavy,
     "{LR25_ARF8M3_TPSM}": Weapons.LR_25___25_x_UnGd_Rkts__50_mm_ARF_8_M3_TP_SM,
@@ -12625,6 +12662,8 @@ weapon_ids = {
     "PTB-1200-F1-EMPTY": Weapons.PTB_1200_F1_EMPTY,
     "PTB-580G-F1": Weapons.PTB_580G_F1,
     "PTB-580G-F1-EMPTY": Weapons.PTB_580G_F1_EMPTY,
+    "PYLON_TANK_F104": Weapons.PYLON_TANK_F104,
+    "PYLON_TANK_F104_EMPTY": Weapons.PYLON_TANK_F104_EMPTY,
     "{P-50T}": Weapons.P_50T___50kg_Practice_Bomb_LD,
     "{R530F_EM}": Weapons.R530F_EM,
     "{R530F_IR}": Weapons.R530F_IR,
@@ -12651,6 +12690,8 @@ weapon_ids = {
     "{RB75}": Weapons.Rb_75A__AGM_65A_Maverick___TV_ASM_,
     "{RB75B}": Weapons.Rb_75B__AGM_65B_Maverick___TV_ASM_,
     "{RB75T}": Weapons.Rb_75T__AGM_65A_Maverick___TV_ASM_Lg_HE_Whd_,
+    "RIGHT_TIP_TANK_F104": Weapons.RIGHT_TIP_TANK_F104,
+    "RIGHT_TIP_TANK_F104_EMPTY": Weapons.RIGHT_TIP_TANK_F104_EMPTY,
     "{RKL609_L}": Weapons.RKL609_ECM_Pod__Left_,
     "{RKL609_R}": Weapons.RKL609_ECM_Pod__Right_,
     "{RN-24}": Weapons.RN_24___470kg__nuclear_bomb__free_fall,
@@ -12864,6 +12905,7 @@ weapon_ids = {
     "{YJ_83K}": Weapons.YJ_83K,
     "{Yu_6}": Weapons.YU_6,
     "{GD_F100_ZELL}": Weapons.ZELL_Booster,
+    "ZELL_ROCKET_F104": Weapons.ZELL_ROCKET_F104,
     "{MOSQUITO_100GAL_SLIPPER_TANK}": Weapons._100_gal__Drop_Tank,
     "{US_108GAL_PAPER_FUEL_TANK}": Weapons._108_US_gal__Paper_Fuel_Tank,
     "{JU88A4TORP_10xSC50_on_InvCountedAttachmentPoints}": Weapons._10_x_SC_50___50kg_GP_Bomb_LD,

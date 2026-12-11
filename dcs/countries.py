@@ -459,6 +459,7 @@ class Russia(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -549,6 +550,7 @@ class Russia(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -1234,6 +1236,7 @@ class Ukraine(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -1315,6 +1318,7 @@ class Ukraine(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -1818,6 +1822,7 @@ class USA(Country):
         JF_17 = planes.JF_17
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_4E_45MC = planes.F_4E_45MC
         QF_4E = planes.QF_4E
@@ -1911,6 +1916,7 @@ class USA(Country):
         Plane.JF_17,
         Plane.Falcon_Gyrocopter,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_4E_45MC,
         Plane.QF_4E,
@@ -2355,6 +2361,7 @@ class Turkey(Country):
         RQ_1A_Predator = planes.RQ_1A_Predator
         MosquitoFBMkVI = planes.MosquitoFBMkVI
         C_47 = planes.C_47
+        F_104G = planes.F_104G
         FW_190A8 = planes.FW_190A8
         Bf_109K_4 = planes.Bf_109K_4
         SpitfireLFMkIX = planes.SpitfireLFMkIX
@@ -2424,6 +2431,7 @@ class Turkey(Country):
         Plane.RQ_1A_Predator,
         Plane.MosquitoFBMkVI,
         Plane.C_47,
+        Plane.F_104G,
         Plane.FW_190A8,
         Plane.Bf_109K_4,
         Plane.SpitfireLFMkIX,
@@ -2901,6 +2909,7 @@ class UK(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -2969,6 +2978,7 @@ class UK(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -3424,6 +3434,7 @@ class France(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -3497,6 +3508,7 @@ class France(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -4085,6 +4097,7 @@ class Germany(Country):
         Yak_52 = planes.Yak_52
         MiG_29A = planes.MiG_29A
         C_47 = planes.C_47
+        F_104G = planes.F_104G
         FW_190D9 = planes.FW_190D9
         FW_190A8 = planes.FW_190A8
         Bf_109K_4 = planes.Bf_109K_4
@@ -4155,6 +4168,7 @@ class Germany(Country):
         Plane.Yak_52,
         Plane.MiG_29A,
         Plane.C_47,
+        Plane.F_104G,
         Plane.FW_190D9,
         Plane.FW_190A8,
         Plane.Bf_109K_4,
@@ -5191,6 +5205,7 @@ class USAFAggressors(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -5335,6 +5350,7 @@ class USAFAggressors(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -5973,6 +5989,7 @@ class Canada(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -6037,6 +6054,7 @@ class Canada(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -6433,6 +6451,7 @@ class Spain(Country):
         I_16 = planes.I_16
         KC130 = planes.KC130
         FW_190A8 = planes.FW_190A8
+        F_104G = planes.F_104G
         Bf_109K_4 = planes.Bf_109K_4
         SpitfireLFMkIX = planes.SpitfireLFMkIX
         SpitfireLFMkIXCW = planes.SpitfireLFMkIXCW
@@ -6503,6 +6522,7 @@ class Spain(Country):
         Plane.I_16,
         Plane.KC130,
         Plane.FW_190A8,
+        Plane.F_104G,
         Plane.Bf_109K_4,
         Plane.SpitfireLFMkIX,
         Plane.SpitfireLFMkIXCW,
@@ -6973,6 +6993,7 @@ class TheNetherlands(Country):
         F_16C_50 = planes.F_16C_50
         MQ_9_Reaper = planes.MQ_9_Reaper
         C_47 = planes.C_47
+        F_104G = planes.F_104G
         FW_190A8 = planes.FW_190A8
         Bf_109K_4 = planes.Bf_109K_4
         SpitfireLFMkIX = planes.SpitfireLFMkIX
@@ -7041,6 +7062,7 @@ class TheNetherlands(Country):
         Plane.F_16C_50,
         Plane.MQ_9_Reaper,
         Plane.C_47,
+        Plane.F_104G,
         Plane.FW_190A8,
         Plane.Bf_109K_4,
         Plane.SpitfireLFMkIX,
@@ -7477,6 +7499,7 @@ class Belgium(Country):
         F_16A = planes.F_16A
         MosquitoFBMkVI = planes.MosquitoFBMkVI
         C_47 = planes.C_47
+        F_104G = planes.F_104G
         FW_190A8 = planes.FW_190A8
         Bf_109K_4 = planes.Bf_109K_4
         SpitfireLFMkIX = planes.SpitfireLFMkIX
@@ -7543,6 +7566,7 @@ class Belgium(Country):
         Plane.F_16A,
         Plane.MosquitoFBMkVI,
         Plane.C_47,
+        Plane.F_104G,
         Plane.FW_190A8,
         Plane.Bf_109K_4,
         Plane.SpitfireLFMkIX,
@@ -7941,6 +7965,7 @@ class Norway(Country):
         F_86F_FC = planes.F_86F_FC
         MosquitoFBMkVI = planes.MosquitoFBMkVI
         C_47 = planes.C_47
+        F_104G = planes.F_104G
         FW_190A8 = planes.FW_190A8
         Bf_109K_4 = planes.Bf_109K_4
         SpitfireLFMkIX = planes.SpitfireLFMkIX
@@ -8007,6 +8032,7 @@ class Norway(Country):
         Plane.F_86F_FC,
         Plane.MosquitoFBMkVI,
         Plane.C_47,
+        Plane.F_104G,
         Plane.FW_190A8,
         Plane.Bf_109K_4,
         Plane.SpitfireLFMkIX,
@@ -8400,6 +8426,7 @@ class Denmark(Country):
         F_86F_Sabre = planes.F_86F_Sabre
         F_86F_FC = planes.F_86F_FC
         C_47 = planes.C_47
+        F_104G = planes.F_104G
         FW_190A8 = planes.FW_190A8
         Bf_109K_4 = planes.Bf_109K_4
         SpitfireLFMkIX = planes.SpitfireLFMkIX
@@ -8466,6 +8493,7 @@ class Denmark(Country):
         Plane.F_86F_Sabre,
         Plane.F_86F_FC,
         Plane.C_47,
+        Plane.F_104G,
         Plane.FW_190A8,
         Plane.Bf_109K_4,
         Plane.SpitfireLFMkIX,
@@ -8912,6 +8940,7 @@ class Israel(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_4E_45MC = planes.F_4E_45MC
         QF_4E = planes.QF_4E
@@ -8981,6 +9010,7 @@ class Israel(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_4E_45MC,
         Plane.QF_4E,
@@ -9495,6 +9525,7 @@ class Georgia(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -9561,6 +9592,7 @@ class Georgia(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -9993,6 +10025,7 @@ class Insurgents(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -10053,6 +10086,7 @@ class Insurgents(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -10431,6 +10465,7 @@ class Abkhazia(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -10494,6 +10529,7 @@ class Abkhazia(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -10849,6 +10885,7 @@ class SouthOssetia(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -10907,6 +10944,7 @@ class SouthOssetia(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -11203,6 +11241,7 @@ class Italy(Country):
         KC130 = planes.KC130
         MB_339A = planes.MB_339A
         C_47 = planes.C_47
+        F_104G = planes.F_104G
         FW_190A8 = planes.FW_190A8
         Bf_109K_4 = planes.Bf_109K_4
         SpitfireLFMkIX = planes.SpitfireLFMkIX
@@ -11273,6 +11312,7 @@ class Italy(Country):
         Plane.KC130,
         Plane.MB_339A,
         Plane.C_47,
+        Plane.F_104G,
         Plane.FW_190A8,
         Plane.Bf_109K_4,
         Plane.SpitfireLFMkIX,
@@ -11724,6 +11764,7 @@ class Australia(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -11788,6 +11829,7 @@ class Australia(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -12162,6 +12204,7 @@ class Switzerland(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -12222,6 +12265,7 @@ class Switzerland(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -12564,6 +12608,7 @@ class Austria(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -12624,6 +12669,7 @@ class Austria(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -13169,6 +13215,7 @@ class Belarus(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -13239,6 +13286,7 @@ class Belarus(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -13688,6 +13736,7 @@ class Bulgaria(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -13756,6 +13805,7 @@ class Bulgaria(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -14202,6 +14252,7 @@ class CzechRepublic(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -14266,6 +14317,7 @@ class CzechRepublic(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -14715,6 +14767,7 @@ class China(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -14786,6 +14839,7 @@ class China(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -15075,6 +15129,7 @@ class Croatia(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -15134,6 +15189,7 @@ class Croatia(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -15647,6 +15703,7 @@ class Egypt(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_4E_45MC = planes.F_4E_45MC
         QF_4E = planes.QF_4E
@@ -15713,6 +15770,7 @@ class Egypt(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_4E_45MC,
         Plane.QF_4E,
@@ -16217,6 +16275,7 @@ class Finland(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -16276,6 +16335,7 @@ class Finland(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -16703,6 +16763,7 @@ class Greece(Country):
         F_16C_50 = planes.F_16C_50
         M_2000C = planes.M_2000C
         C_47 = planes.C_47
+        F_104G = planes.F_104G
         FW_190A8 = planes.FW_190A8
         Bf_109K_4 = planes.Bf_109K_4
         SpitfireLFMkIX = planes.SpitfireLFMkIX
@@ -16770,6 +16831,7 @@ class Greece(Country):
         Plane.F_16C_50,
         Plane.M_2000C,
         Plane.C_47,
+        Plane.F_104G,
         Plane.FW_190A8,
         Plane.Bf_109K_4,
         Plane.SpitfireLFMkIX,
@@ -17317,6 +17379,7 @@ class Hungary(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -17380,6 +17443,7 @@ class Hungary(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -17803,6 +17867,7 @@ class India(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -17871,6 +17936,7 @@ class India(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -18361,6 +18427,7 @@ class Iran(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -18433,6 +18500,7 @@ class Iran(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -18930,6 +18998,7 @@ class Iraq(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_4E_45MC = planes.F_4E_45MC
         QF_4E = planes.QF_4E
@@ -19002,6 +19071,7 @@ class Iraq(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_4E_45MC,
         Plane.QF_4E,
@@ -19462,6 +19532,7 @@ class Japan(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -19524,6 +19595,7 @@ class Japan(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -20091,6 +20163,7 @@ class Kazakhstan(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -20162,6 +20235,7 @@ class Kazakhstan(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -20564,6 +20638,7 @@ class NorthKorea(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -20625,6 +20700,7 @@ class NorthKorea(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -21028,6 +21104,7 @@ class Pakistan(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_4E_45MC = planes.F_4E_45MC
         QF_4E = planes.QF_4E
@@ -21095,6 +21172,7 @@ class Pakistan(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_4E_45MC,
         Plane.QF_4E,
@@ -21595,6 +21673,7 @@ class Poland(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_4E_45MC = planes.F_4E_45MC
         QF_4E = planes.QF_4E
@@ -21665,6 +21744,7 @@ class Poland(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_4E_45MC,
         Plane.QF_4E,
@@ -22169,6 +22249,7 @@ class Romania(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -22234,6 +22315,7 @@ class Romania(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -22659,6 +22741,7 @@ class SaudiArabia(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -22725,6 +22808,7 @@ class SaudiArabia(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -23177,6 +23261,7 @@ class Serbia(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -23240,6 +23325,7 @@ class Serbia(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -23659,6 +23745,7 @@ class Slovakia(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -23722,6 +23809,7 @@ class Slovakia(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -24129,6 +24217,7 @@ class SouthKorea(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_4E_45MC = planes.F_4E_45MC
         QF_4E = planes.QF_4E
@@ -24194,6 +24283,7 @@ class SouthKorea(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_4E_45MC,
         Plane.QF_4E,
@@ -24552,6 +24642,7 @@ class Sweden(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -24615,6 +24706,7 @@ class Sweden(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -25100,6 +25192,7 @@ class Syria(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -25166,6 +25259,7 @@ class Syria(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -25578,6 +25672,7 @@ class Yemen(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -25641,6 +25736,7 @@ class Yemen(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -26082,6 +26178,7 @@ class Vietnam(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -26146,6 +26243,7 @@ class Vietnam(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -26552,6 +26650,7 @@ class Venezuela(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -26614,6 +26713,7 @@ class Venezuela(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -26960,6 +27060,7 @@ class Tunisia(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -27020,6 +27121,7 @@ class Tunisia(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -27388,6 +27490,7 @@ class Thailand(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -27451,6 +27554,7 @@ class Thailand(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -27834,6 +27938,7 @@ class Sudan(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -27898,6 +28003,7 @@ class Sudan(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -28234,6 +28340,7 @@ class Philippines(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -28296,6 +28403,7 @@ class Philippines(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -28689,6 +28797,7 @@ class Morocco(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_4E_45MC = planes.F_4E_45MC
         QF_4E = planes.QF_4E
@@ -28753,6 +28862,7 @@ class Morocco(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_4E_45MC,
         Plane.QF_4E,
@@ -29103,6 +29213,7 @@ class Mexico(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -29164,6 +29275,7 @@ class Mexico(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -29533,6 +29645,7 @@ class Malaysia(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -29594,6 +29707,7 @@ class Malaysia(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -30008,6 +30122,7 @@ class Libya(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -30073,6 +30188,7 @@ class Libya(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -30473,6 +30589,7 @@ class Jordan(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -30537,6 +30654,7 @@ class Jordan(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -30968,6 +31086,7 @@ class Indonesia(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -31035,6 +31154,7 @@ class Indonesia(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -31383,6 +31503,7 @@ class Honduras(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -31443,6 +31564,7 @@ class Honduras(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -31837,6 +31959,7 @@ class Ethiopia(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -31899,6 +32022,7 @@ class Ethiopia(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -32277,6 +32401,7 @@ class Chile(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_4E_45MC = planes.F_4E_45MC
         QF_4E = planes.QF_4E
@@ -32343,6 +32468,7 @@ class Chile(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_4E_45MC,
         Plane.QF_4E,
@@ -32741,6 +32867,7 @@ class Brazil(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -32802,6 +32929,7 @@ class Brazil(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -33187,6 +33315,7 @@ class Bahrain(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -33245,6 +33374,7 @@ class Bahrain(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -33630,6 +33760,7 @@ class ThirdReich(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -33689,6 +33820,7 @@ class ThirdReich(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -34102,6 +34234,7 @@ class Yugoslavia(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -34163,6 +34296,7 @@ class Yugoslavia(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -34717,6 +34851,7 @@ class USSR(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -34801,6 +34936,7 @@ class USSR(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -35131,6 +35267,7 @@ class ItalianSocialRepublic(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -35189,6 +35326,7 @@ class ItalianSocialRepublic(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -35751,6 +35889,7 @@ class Algeria(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -35827,6 +35966,7 @@ class Algeria(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -36248,6 +36388,7 @@ class Kuwait(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -36310,6 +36451,7 @@ class Kuwait(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -36676,6 +36818,7 @@ class Qatar(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -36738,6 +36881,7 @@ class Qatar(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -37145,6 +37289,7 @@ class Oman(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_4E_45MC = planes.F_4E_45MC
         QF_4E = planes.QF_4E
@@ -37207,6 +37352,7 @@ class Oman(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_4E_45MC,
         Plane.QF_4E,
@@ -37620,6 +37766,7 @@ class UnitedArabEmirates(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -37684,6 +37831,7 @@ class UnitedArabEmirates(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -38040,6 +38188,7 @@ class SouthAfrica(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -38104,6 +38253,7 @@ class SouthAfrica(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -38564,6 +38714,7 @@ class Cuba(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -38633,6 +38784,7 @@ class Cuba(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -39010,6 +39162,7 @@ class Portugal(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_4E_45MC = planes.F_4E_45MC
         QF_4E = planes.QF_4E
@@ -39075,6 +39228,7 @@ class Portugal(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_4E_45MC,
         Plane.QF_4E,
@@ -39532,6 +39686,7 @@ class GDR(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -39596,6 +39751,7 @@ class GDR(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -39990,6 +40146,7 @@ class Lebanon(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -40050,6 +40207,7 @@ class Lebanon(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -41053,6 +41211,7 @@ class CombinedJointTaskForcesBlue(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -41197,6 +41356,7 @@ class CombinedJointTaskForcesBlue(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -42415,6 +42575,7 @@ class CombinedJointTaskForcesRed(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -42559,6 +42720,7 @@ class CombinedJointTaskForcesRed(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -43777,6 +43939,7 @@ class UnitedNationsPeacekeepers(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -43921,6 +44084,7 @@ class UnitedNationsPeacekeepers(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -44498,6 +44662,7 @@ class Argentina(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -44559,6 +44724,7 @@ class Argentina(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -44950,6 +45116,7 @@ class Cyprus(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -45009,6 +45176,7 @@ class Cyprus(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -45379,6 +45547,7 @@ class Slovenia(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -45439,6 +45608,7 @@ class Slovenia(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -45809,6 +45979,7 @@ class Bolivia(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -45871,6 +46042,7 @@ class Bolivia(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -46211,6 +46383,7 @@ class Ghana(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -46270,6 +46443,7 @@ class Ghana(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -46638,6 +46812,7 @@ class Nigeria(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -46698,6 +46873,7 @@ class Nigeria(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -47079,6 +47255,7 @@ class Peru(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -47144,6 +47321,7 @@ class Peru(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -47500,6 +47678,7 @@ class Ecuador(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -47560,6 +47739,7 @@ class Ecuador(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -47985,6 +48165,7 @@ class Afghanistan(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_16C_50 = planes.F_16C_50
         F_4E_45MC = planes.F_4E_45MC
@@ -48047,6 +48228,7 @@ class Afghanistan(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_16C_50,
         Plane.F_4E_45MC,
@@ -48442,6 +48624,7 @@ class NewZealand(Country):
         Falcon_Gyrocopter = planes.Falcon_Gyrocopter
         Christen_Eagle_II = planes.Christen_Eagle_II
         F_100D = planes.F_100D
+        F_104G = planes.F_104G
         F_15ESE = planes.F_15ESE
         F_4E_45MC = planes.F_4E_45MC
         QF_4E = planes.QF_4E
@@ -48502,6 +48685,7 @@ class NewZealand(Country):
         Plane.Falcon_Gyrocopter,
         Plane.Christen_Eagle_II,
         Plane.F_100D,
+        Plane.F_104G,
         Plane.F_15ESE,
         Plane.F_4E_45MC,
         Plane.QF_4E,

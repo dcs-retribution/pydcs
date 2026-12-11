@@ -134,6 +134,17 @@ class FlyingType(UnitType):
                                 FlyingType._payload_cache[payload_path] = g.group(1)
                                 break
 
+    @staticmethod
+    def _unknown_payload_global(payload_path: Path):
+        # DCS evaluates an undefined global as nil, so an unknown task name in a
+        # payload file is ignored in game. Do the same instead of failing to load every payload.
+        def lookup(name: str) -> None:
+            logging.getLogger("pydcs").warning(
+                "Unknown name %s in %s, treating it as nil", name, payload_path
+            )
+            return None
+        return lookup
+
     @classmethod
     def load_payloads(cls):
         # avoid cyclic dependency
@@ -159,7 +170,11 @@ class FlyingType(UnitType):
                     continue
                 if FlyingType._payload_cache[payload_path] == cls.id and payload_path.exists():
                     try:
-                        payload_main = lua.loads(payload_path.read_text(), _globals=FlyingType._UnitPayloadGlobals)
+                        payload_main = lua.loads(
+                            payload_path.read_text(),
+                            _globals=FlyingType._UnitPayloadGlobals,
+                            unknown_variable_lookup=FlyingType._unknown_payload_global(payload_path),
+                        )
                     except SyntaxError:
                         print("Error parsing lua file '{f}'".format(f=payload_path), file=sys.stderr)
                         raise
