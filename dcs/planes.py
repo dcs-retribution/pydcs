@@ -10089,7 +10089,7 @@ class AV8BNA(PlaneType):
         "GBULaserCode100": UnitPropertyDescription(
             identifier="GBULaserCode100",
             control="spinbox",
-            label="Laser code for GBUs, 1x11",
+            label="Laser code 2nd dgt GBU, 1x11",
             minimum=5,
             maximum=8,
             default=6,
@@ -10098,7 +10098,7 @@ class AV8BNA(PlaneType):
         "GBULaserCode10": UnitPropertyDescription(
             identifier="GBULaserCode10",
             control="spinbox",
-            label="Laser code for GBUs, 11x1",
+            label="Laser code 3rd dgt GBU, 11x1",
             minimum=1,
             maximum=8,
             default=8,
@@ -10107,7 +10107,7 @@ class AV8BNA(PlaneType):
         "GBULaserCode1": UnitPropertyDescription(
             identifier="GBULaserCode1",
             control="spinbox",
-            label="Laser code for GBUs, 111x",
+            label="Laser code 4th dgt GBU, 111x",
             minimum=1,
             maximum=8,
             default=8,
@@ -12623,6 +12623,151 @@ class F_100D(PlaneType):
 
     tasks = [task.CAS, task.CAP, task.Escort, task.FighterSweep, task.GroundAttack, task.Intercept, task.RunwayAttack, task.SEAD, task.Reconnaissance]
     task_default = task.GroundAttack
+
+
+class F_104G(PlaneType):
+    id = "F-104G"
+    height = 4.5
+    width = 6.69
+    length = 16.66
+    fuel_max = 2709
+    max_speed = 2134.8
+    chaff = 0
+    flare = 0
+    charge_total = 60
+    chaff_charge_size = 1
+    flare_charge_size = 2
+    category = "Interceptor"  #{78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}
+    radio_frequency = 127.5
+
+    panel_radio = {
+        1: {
+            "channels": {
+                1: 225,
+                2: 226,
+                4: 229.5,
+                8: 237,
+                16: 261,
+                17: 262,
+                9: 240,
+                18: 263,
+                5: 230,
+                10: 245.5,
+                20: 270,
+                21: 272,
+                11: 247,
+                22: 275,
+                3: 227,
+                6: 232,
+                12: 250,
+                24: 280,
+                25: 281,
+                13: 251,
+                26: 283,
+                7: 235,
+                14: 255,
+                27: 285,
+                23: 276,
+                19: 267,
+                15: 257
+            },
+        },
+        2: {
+            "channels": {
+                1: 242,
+                2: 244
+            },
+        },
+    }
+
+    property_defaults: Dict[str, Any] = {
+    }
+
+    properties = {
+    }
+
+    livery_name = "F-104G"  # from type
+#ERRR <CLEAN>
+
+    class Pylon1:
+        AIM_9B_Sidewinder_IR_AAM = (1, Weapons.AIM_9B_Sidewinder_IR_AAM)
+        AIM_9J_Sidewinder_IR_AAM = (1, Weapons.AIM_9J_Sidewinder_IR_AAM)
+        LEFT_TIP_TANK_F104 = (1, Weapons.LEFT_TIP_TANK_F104)
+        LEFT_TIP_TANK_F104_EMPTY = (1, Weapons.LEFT_TIP_TANK_F104_EMPTY)
+#ERRR <CLEAN>
+
+    class Pylon2:
+        AIM_9B_Sidewinder_IR_AAM = (2, Weapons.AIM_9B_Sidewinder_IR_AAM)
+        AIM_9J_Sidewinder_IR_AAM = (2, Weapons.AIM_9J_Sidewinder_IR_AAM)
+        Mk_82___500lb_GP_Bomb_LD = (2, Weapons.Mk_82___500lb_GP_Bomb_LD)
+        Mk_82_Snakeye___500lb_GP_Bomb_HD = (2, Weapons.Mk_82_Snakeye___500lb_GP_Bomb_HD)
+        Mk_83___1000lb_GP_Bomb_LD = (2, Weapons.Mk_83___1000lb_GP_Bomb_LD)
+        SAMP_250___250_kg_GP_Bomb_LD = (2, Weapons.SAMP_250___250_kg_GP_Bomb_LD)
+        SAMP_250___250_kg_GP_Chute_Retarded_Bomb_HD = (2, Weapons.SAMP_250___250_kg_GP_Chute_Retarded_Bomb_HD)
+        Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets = (2, Weapons.Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets)
+        LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_M156_SM = (2, Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_M156_SM)
+        LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_1_HE = (2, Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_1_HE)
+        LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_M156_SM = (2, Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_M156_SM)
+        LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_1_HE = (2, Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_1_HE)
+        LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE = (2, Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE)
+        LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE_ = (2, Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE_)
+        PYLON_TANK_F104 = (2, Weapons.PYLON_TANK_F104)
+        PYLON_TANK_F104_EMPTY = (2, Weapons.PYLON_TANK_F104_EMPTY)
+#ERRR <CLEAN>
+
+    class Pylon3:
+        AIM_9B_Sidewinder_IR_AAM = (3, Weapons.AIM_9B_Sidewinder_IR_AAM)
+        AIM_9J_Sidewinder_IR_AAM = (3, Weapons.AIM_9J_Sidewinder_IR_AAM)
+#ERRR <CLEAN>
+
+    class Pylon4:
+        Mk_82___500lb_GP_Bomb_LD = (4, Weapons.Mk_82___500lb_GP_Bomb_LD)
+        Mk_82_Snakeye___500lb_GP_Bomb_HD = (4, Weapons.Mk_82_Snakeye___500lb_GP_Bomb_HD)
+        Mk_83___1000lb_GP_Bomb_LD = (4, Weapons.Mk_83___1000lb_GP_Bomb_LD)
+        Mk_84_AIR__BSU_50____2000_lb_GP_Chute_Retarded_Bomb_HD = (4, Weapons.Mk_84_AIR__BSU_50____2000_lb_GP_Chute_Retarded_Bomb_HD)
+        Mk_84_AIR__BSU_50____2000_lb_TP_Chute_Retarded_Bomb_HD = (4, Weapons.Mk_84_AIR__BSU_50____2000_lb_TP_Chute_Retarded_Bomb_HD)
+        SAMP_250___250_kg_GP_Bomb_LD = (4, Weapons.SAMP_250___250_kg_GP_Bomb_LD)
+        SAMP_250___250_kg_GP_Chute_Retarded_Bomb_HD = (4, Weapons.SAMP_250___250_kg_GP_Chute_Retarded_Bomb_HD)
+        Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets = (4, Weapons.Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets)
+#ERRR <CLEAN>
+
+    class Pylon5:
+        AIM_9B_Sidewinder_IR_AAM = (5, Weapons.AIM_9B_Sidewinder_IR_AAM)
+        AIM_9J_Sidewinder_IR_AAM = (5, Weapons.AIM_9J_Sidewinder_IR_AAM)
+#ERRR <CLEAN>
+
+    class Pylon6:
+        AIM_9B_Sidewinder_IR_AAM = (6, Weapons.AIM_9B_Sidewinder_IR_AAM)
+        AIM_9J_Sidewinder_IR_AAM = (6, Weapons.AIM_9J_Sidewinder_IR_AAM)
+        Mk_82___500lb_GP_Bomb_LD = (6, Weapons.Mk_82___500lb_GP_Bomb_LD)
+        Mk_82_Snakeye___500lb_GP_Bomb_HD = (6, Weapons.Mk_82_Snakeye___500lb_GP_Bomb_HD)
+        Mk_83___1000lb_GP_Bomb_LD = (6, Weapons.Mk_83___1000lb_GP_Bomb_LD)
+        SAMP_250___250_kg_GP_Bomb_LD = (6, Weapons.SAMP_250___250_kg_GP_Bomb_LD)
+        SAMP_250___250_kg_GP_Chute_Retarded_Bomb_HD = (6, Weapons.SAMP_250___250_kg_GP_Chute_Retarded_Bomb_HD)
+        Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets = (6, Weapons.Mk_20_Rockeye___490lbs_CBU__247_x_HEAT_Bomblets)
+        LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_M156_SM = (6, Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_M156_SM)
+        LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_1_HE = (6, Weapons.LAU_68___7_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_1_HE)
+        LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_M156_SM = (6, Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_M156_SM)
+        LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_1_HE = (6, Weapons.LAU_3___19_x_UnGd_Rkts__70_mm_Mk_4_FFAR_Mk_1_HE)
+        LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE = (6, Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE)
+        LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE_ = (6, Weapons.LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE_)
+        PYLON_TANK_F104 = (6, Weapons.PYLON_TANK_F104)
+        PYLON_TANK_F104_EMPTY = (6, Weapons.PYLON_TANK_F104_EMPTY)
+#ERRR <CLEAN>
+
+    class Pylon7:
+        AIM_9B_Sidewinder_IR_AAM = (7, Weapons.AIM_9B_Sidewinder_IR_AAM)
+        AIM_9J_Sidewinder_IR_AAM = (7, Weapons.AIM_9J_Sidewinder_IR_AAM)
+        RIGHT_TIP_TANK_F104 = (7, Weapons.RIGHT_TIP_TANK_F104)
+        RIGHT_TIP_TANK_F104_EMPTY = (7, Weapons.RIGHT_TIP_TANK_F104_EMPTY)
+
+    class Pylon8:
+        ZELL_ROCKET_F104 = (8, Weapons.ZELL_ROCKET_F104)
+
+    pylons: Set[int] = {1, 2, 3, 4, 5, 6, 7, 8}
+
+    tasks = [task.GroundAttack, task.RunwayAttack, task.PinpointStrike, task.CAS, task.AFAC, task.CAP, task.Escort, task.FighterSweep, task.Intercept]
+    task_default = task.CAP
 
 
 class F_15ESE(PlaneType):
@@ -18781,8 +18926,8 @@ class F4U_1D_CW(PlaneType):
         "F4U_GunsConvergence_Outer": 2,
         "F4U_CW_number": True,
         "F4U_CW_number_1": 6,
-        "F4U_CW_number_2": 2,
-        "F4U_CW_number_3": 6,
+        "F4U_CW_number_2": 7,
+        "F4U_CW_number_3": 8,
     }
 
     class Properties:
@@ -18957,7 +19102,7 @@ class F4U_1D_CW(PlaneType):
             identifier="F4U_CW_number_2",
             control="comboList",
             label="2nd number",
-            default=2,
+            default=7,
             values={
                 0: "0",
                 1: "1",
@@ -18975,7 +19120,7 @@ class F4U_1D_CW(PlaneType):
             identifier="F4U_CW_number_3",
             control="comboList",
             label="3rd number",
-            default=6,
+            default=8,
             values={
                 0: "0",
                 1: "1",
@@ -37376,6 +37521,7 @@ plane_map = {
     "Falcon_Gyrocopter": Falcon_Gyrocopter,
     "Christen Eagle II": Christen_Eagle_II,
     "F-100D": F_100D,
+    "F-104G": F_104G,
     "F-15ESE": F_15ESE,
     "F-16C_50": F_16C_50,
     "F-4E-45MC": F_4E_45MC,

@@ -1970,6 +1970,13 @@ class Heliport:
         category = "Heliports"
         rate = 50
 
+    class F104_ZELL_Platform(unittype.StaticType):
+        id = "F104 ZELL Platform"
+        name = "F104 ZELL Platform"
+        shape_name = "F-104G_ZELL_PLATFORM"
+        category = "Heliports"
+        rate = 100
+
 heliport_map = {
     "FARP": Heliport.FARP,
     "SINGLE_HELIPAD": Heliport.SINGLE_HELIPAD,
@@ -1978,4 +1985,5 @@ heliport_map = {
     "Gas platform": Heliport.Gas_platform,
     "Invisible FARP": Heliport.Invisible_FARP,
     "Zell": Heliport.Zell,
+    "F104 ZELL Platform": Heliport.F104_ZELL_Platform,
 }
