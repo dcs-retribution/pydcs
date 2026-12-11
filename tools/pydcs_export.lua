@@ -510,6 +510,7 @@ flyable["F-15C"] = true
 flyable["F-16C_50"] = true
 flyable["FA-18C_hornet"] = true
 flyable["F-100D"] = true
+flyable["F-104G"] = true
 flyable["F-4E-45MC"] = true
 flyable["F-5E-3"] = true
 flyable["F-5E-3_FC"] = true
