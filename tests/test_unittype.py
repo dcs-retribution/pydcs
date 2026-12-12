@@ -95,3 +95,38 @@ def test_plane_liveries_for_country(tmp_path: Path) -> None:
         set(F_16C_50.iter_liveries_for_country(dcs.countries.get_by_short_name("USA")))
         == expected
     )
+
+
+def test_payload_unknown_global_is_nil(tmp_path: Path) -> None:
+    import dcs.lua as lua
+    from dcs import task
+    from dcs.unittype import FlyingType
+
+    payload_globals = {v.internal_name: v.id for v in task.MainTask.map.values()}
+    payload = textwrap.dedent(
+        """\
+        local unitPayloads = {
+            ["name"] = "F-104G",
+            ["payloads"] = {
+                [1] = {
+                    ["name"] = "Tip 2*AIM-9B",
+                    ["pylons"] = {},
+                    ["tasks"] = {
+                        [1] = Intercept,
+                        [2] = FOO,
+                    },
+                },
+            },
+            ["unitType"] = "F-104G",
+        }
+        return unitPayloads
+        """
+    )
+    parsed = lua.loads(
+        payload,
+        _globals=payload_globals,
+        unknown_variable_lookup=FlyingType._unknown_payload_global(tmp_path / "F-104G.lua"),
+    )
+    tasks = parsed["unitPayloads"]["payloads"][1]["tasks"]
+    assert tasks[1] == task.Intercept.id
+    assert tasks[2] is None

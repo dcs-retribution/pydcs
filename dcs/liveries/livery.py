@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import ast
 import logging
 import os.path
 import re
@@ -94,8 +95,9 @@ class Livery:
         regex = r'^countries\s*=\s*(\{\s*"[A-Z]+"\s*(?:,\s*"[A-Z]+"\s*)*\s*,?\s*\})\s*(?:--.*)?$'
         countries = _regex_group_extractor(regex, code)
         if countries is not None:
-            exec(f"country_list = {countries}")
-            countries = set(filter(lambda x: x != "", locals()['country_list']))
+            # The Lua table literal {"A", "B"} is also a valid Python set literal.
+            country_list = ast.literal_eval(countries)
+            countries = set(filter(lambda x: x != "", country_list))
 
         order = _regex_group_extractor(r'^order\s*=\s*(-?[0-9]+)\s*(?:--.*)?$', code, 0)
         order = None if path_id == "default" else order

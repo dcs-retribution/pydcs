@@ -6,11 +6,30 @@
 -- settings
 -------------------------------------------------------------------------------
 
--- edit export_path to your export folder
-local base_path = "D:\\Work\\DCS\\dcs\\dcs\\"
-local export_path = base_path .. "dcs\\"
+-- exports are written to <user home>\pydcs_exports\
+local home_dir = os.getenv("USERPROFILE") or os.getenv("HOME")
+if not home_dir then
+    error("pydcs_export: could not determine user home directory")
+end
+home_dir = string.gsub(home_dir, "[\\/]+$", "")
+
+local export_dir = home_dir .. "\\pydcs_exports"
+local base_path = export_dir .. "\\"
+local export_path = base_path
+
+-- create the export folder if it does not exist yet
+if lfs and lfs.mkdir then
+    if not lfs.attributes(export_dir) then
+        lfs.mkdir(export_dir)
+    end
+else
+    os.execute('mkdir "' .. export_dir .. '" 2>nul')
+end
 
 local log_file = io.open(base_path.."export.log", "w")
+if not log_file then
+    error("pydcs_export: could not open log file in " .. base_path)
+end
 
 -------------------------------------------------------------------------------
 -- helper functions
@@ -491,6 +510,7 @@ flyable["F-15C"] = true
 flyable["F-16C_50"] = true
 flyable["FA-18C_hornet"] = true
 flyable["F-100D"] = true
+flyable["F-104G"] = true
 flyable["F-4E-45MC"] = true
 flyable["F-5E-3"] = true
 flyable["F-5E-3_FC"] = true

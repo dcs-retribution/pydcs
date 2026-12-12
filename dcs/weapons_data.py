@@ -154,6 +154,12 @@ class Weapons:
         "weight": 185,
         "settings": weapon_settings_registry["905ae409"],
     }
+    AGM_45B_Shrike_ARM__LAU_34_ = {
+        "clsid": "{LAU_34_AGM_45B}",
+        "name": "AGM-45B Shrike ARM (LAU-34)",
+        "weight": 224,
+        "settings": weapon_settings_registry["905ae409"],
+    }
     AGM_62_Walleye_II___Guided_Weapon_Mk_5__TV_Guided_ = {
         "clsid": "{C40A1E3A-DD05-40D9-85A4-217729E37FAE}",
         "name": "AGM-62 Walleye II - Guided Weapon Mk 5 (TV Guided)",
@@ -819,7 +825,7 @@ class Weapons:
     APU_68___S_24B___240mm_UnGd_Rkt__235kg__HE_Frag___Low_Smk__ = {
         "clsid": "{ROCKETS_S24B_BDZ-UMK2-B}",
         "name": "APU-68 - S-24B - 240mm UnGd Rkt, 235kg, HE/Frag, (Low Smk)",
-        "weight": 350,
+        "weight": 355,
     }
     APU_6___6_x_9M127_Vikhr___ATGM__LOSBR__Tandem_HEAT_Frag = {
         "clsid": "{A6FD14D3-6D30-4C85-88A7-8D17BEE120E2}",
@@ -1195,7 +1201,7 @@ class Weapons:
     BetAB_500ShP___500_kg_Concrete_Piercing_Bomb_HD_w_booster_ = {
         "clsid": "{AB_BETAB-500SHP_BDZ-UMK2-B}",
         "name": "BetAB-500ShP - 500 kg Concrete Piercing Bomb HD w booster",
-        "weight": 435,
+        "weight": 440,
         "settings": weapon_settings_registry["64ba4042"],
     }
     BetAB_500___500_kg_Concrete_Piercing_Bomb_LD = {
@@ -1207,7 +1213,7 @@ class Weapons:
     BetAB_500___500_kg_Concrete_Piercing_Bomb_LD_ = {
         "clsid": "{AB_BETAB-500_BDZ-UMK2-B}",
         "name": "BetAB-500 - 500 kg Concrete Piercing Bomb LD",
-        "weight": 531,
+        "weight": 536,
         "settings": weapon_settings_registry["e61b3f21"],
     }
     BF109K_4_FUEL_TANK = {
@@ -1930,12 +1936,12 @@ class Weapons:
     B_8M1___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag_ = {
         "clsid": "{ROCKETS_S8-KOM_BDZ-UMK2-B}",
         "name": "B-8M1 - 20 x UnGd Rkts, 80 mm S-8KOM HEAT/Frag",
-        "weight": 430,
+        "weight": 435,
     }
     B_8M1___20_x_UnGd_Rkts__80_mm_S_8OFP2_MPP = {
         "clsid": "{ROCKETS_S8-OFP2_BDZ-UMK2-B}",
         "name": "B-8M1 - 20 x UnGd Rkts, 80 mm S-8OFP2 MPP",
-        "weight": 430,
+        "weight": 435,
     }
     B_8M1___20_x_UnGd_Rkts__80_mm_S_8OM_IL = {
         "clsid": "{B8M1_S8OM}",
@@ -1950,7 +1956,7 @@ class Weapons:
     B_8M1___20_x_UnGd_Rkts__80_mm_S_8TsM_SM_Orange_ = {
         "clsid": "{ROCKETS_S8-TSM_BDZ-UMK2-B}",
         "name": "B-8M1 - 20 x UnGd Rkts, 80 mm S-8TsM SM Orange",
-        "weight": 430,
+        "weight": 435,
     }
     B_8V20A_CM = {
         "clsid": "B_8V20A_CM",
@@ -2001,6 +2007,11 @@ class Weapons:
         "clsid": "{6A4B9E69-64FE-439a-9163-3A87FB6A4D81}",
         "name": "B-8V20A - 20 x UnGd Rkts, 80 mm S-8KOM HEAT/Frag",
         "weight": 348,
+    }
+    CATM_7F_3 = {
+        "clsid": "{F14-CATM7F3}",
+        "name": "CATM-7F-3",
+        "weight": 231,
     }
     CATM_9M = {
         "clsid": "CATM-9M",
@@ -2822,12 +2833,12 @@ class Weapons:
     Empty_Pylon_APU_470 = {
         "clsid": "{MIG-29A_EMPTY_APU-470}",
         "name": "Empty Pylon APU-470",
-        "weight": 70,
+        "weight": 75,
     }
     Empty_Pylon_APU_73 = {
         "clsid": "{MIG-29A_EMPTY_APU-73}",
         "name": "Empty Pylon APU-73",
-        "weight": 51,
+        "weight": 61,
     }
     Empty_TER = {
         "clsid": "{HB_A6E_TER}",
@@ -2874,7 +2885,7 @@ class Weapons:
     FAB_250M_62___250_kg_GP_Bomb_LD_ = {
         "clsid": "{AB_FAB-250-M62_BDZ-UMK2-B}",
         "name": "FAB-250M-62 - 250 kg GP Bomb LD",
-        "weight": 282,
+        "weight": 287,
         "settings": weapon_settings_registry["8045551b"],
     }
     FAB_250_M54_TU___235_kg__bomb__parachute = {
@@ -2901,7 +2912,7 @@ class Weapons:
     FAB_500M_62___500_kg_GP_Bomb_LD_ = {
         "clsid": "{AB_FAB-500_BDZ-UMK2-B}",
         "name": "FAB-500M-62 - 500 kg GP Bomb LD",
-        "weight": 575,
+        "weight": 559,
         "settings": weapon_settings_registry["8045551b"],
     }
     FAB_500_M54_TU___480_kg__bomb__parachute = {
@@ -3077,7 +3088,7 @@ class Weapons:
     Fuel_tank_1400L_ = {
         "clsid": "{PTB_1500_MIG29A}",
         "name": "Fuel tank 1400L",
-        "weight": 1262.5,
+        "weight": 1278.5,
     }
     Fuel_tank_2000L = {
         "clsid": "{16602053-4A12-40A2-B214-AB60D481B20E}",
@@ -3994,7 +4005,7 @@ class Weapons:
     KMGU_2___96_x_AO_2_5RT_Dispenser__CBU__HE_Frag_ = {
         "clsid": "{AB_KMGU2-AO_BDZ-UMK2-B}",
         "name": "KMGU-2 - 96 x AO-2.5RT Dispenser (CBU) HE/Frag",
-        "weight": 833,
+        "weight": 838,
     }
     KMGU_2___96_x_PTAB_2_5KO_Dispenser__CBU__HEAT_AP = {
         "clsid": "{96A7F676-F956-404A-AD04-F33FB2C74881}",
@@ -4004,7 +4015,7 @@ class Weapons:
     KMGU_2___96_x_PTAB_2_5KO_Dispenser__CBU__HEAT_AP_ = {
         "clsid": "{AB_KMGU2-PTAB_BDZ-UMK2-B}",
         "name": "KMGU-2 - 96 x PTAB-2.5KO Dispenser (CBU) HEAT/AP",
-        "weight": 730.6,
+        "weight": 735.6,
     }
     KORD_12_7 = {
         "clsid": "KORD_12_7",
@@ -4088,84 +4099,84 @@ class Weapons:
     }
     LAU_105 = {
         "clsid": "LAU-105",
-        "name": "LAU-105",
-        "weight": 18,
+        "name": "DRA - 2 x LAU-105",
+        "weight": 74,
     }
     LAU_105_1_AIM_9L_L = {
         "clsid": "LAU-105_1*AIM-9L_L",
         "name": "LAU-105 - 1 x AIM-9L Sidewinder IR AAM",
-        "weight": 291.73,
+        "weight": 159.73,
         "settings": weapon_settings_registry["fc240df9"],
     }
     LAU_105_1_AIM_9L_R = {
         "clsid": "LAU-105_1*AIM-9L_R",
         "name": "LAU-105 - 1 x AIM-9L Sidewinder IR AAM",
-        "weight": 291.73,
+        "weight": 159.73,
         "settings": weapon_settings_registry["fc240df9"],
     }
     LAU_105_1_AIM_9M_L = {
         "clsid": "LAU-105_1*AIM-9M_L",
         "name": "LAU-105 - 1 x AIM-9M Sidewinder IR AAM",
-        "weight": 291.73,
+        "weight": 159.73,
         "settings": weapon_settings_registry["fc240df9"],
     }
     LAU_105_1_AIM_9M_R = {
         "clsid": "LAU-105_1*AIM-9M_R",
         "name": "LAU-105 - 1 x AIM-9M Sidewinder IR AAM",
-        "weight": 291.73,
+        "weight": 159.73,
         "settings": weapon_settings_registry["fc240df9"],
     }
     LAU_105_1_CATM_9M_L = {
         "clsid": "LAU-105_1*CATM-9M_L",
         "name": "LAU-105 - 1 x Captive AIM-9M for ACM",
-        "weight": 291.73,
+        "weight": 159.73,
     }
     LAU_105_1_CATM_9M_R = {
         "clsid": "LAU-105_1*CATM-9M_R",
         "name": "LAU-105 - 1 x Captive AIM-9M for ACM",
-        "weight": 291.73,
+        "weight": 159.73,
     }
     LAU_105_2_AIM_9L = {
         "clsid": "LAU-105_2*AIM-9L",
         "name": "LAU-105 - 2 x AIM-9L Sidewinder IR AAM",
-        "weight": 377.46,
+        "weight": 245.46,
         "settings": weapon_settings_registry["fc240df9"],
     }
     LAU_105_2_AIM_9P3 = {
         "clsid": "LAU-105_2*AIM-9P3",
         "name": "LAU-105 - 2 x AIM-9P3 Sidewinder IR AAM",
-        "weight": 367.4,
+        "weight": 235.4,
     }
     LAU_105_2_AIM_9P5 = {
         "clsid": "LAU-105_2*AIM-9P5",
         "name": "LAU-105 - 2 x AIM-9P5 Sidewinder IR AAM",
-        "weight": 367.4,
+        "weight": 235.4,
     }
     LAU_105_2_CATM_9M = {
         "clsid": "LAU-105_2*CATM-9M",
         "name": "LAU-105 - 2 x Captive AIM-9M for ACM",
-        "weight": 377.46,
+        "weight": 245.46,
     }
     LAU_105_AIS_ASQ_T50_L = {
         "clsid": "LAU-105_AIS_ASQ_T50_L",
         "name": "LAU-105 - 1 x AN/ASQ-T50 TCTS Pod - ACMI Pod",
-        "weight": 268.6,
+        "weight": 136.6,
     }
     LAU_105_AIS_ASQ_T50_R = {
         "clsid": "LAU-105_AIS_ASQ_T50_R",
         "name": "LAU-105 - 1 x AN/ASQ-T50 TCTS Pod - ACMI Pod",
-        "weight": 268.6,
+        "weight": 136.6,
     }
     LAU_105___2_x_AIM_9M_Sidewinder_IR_AAM = {
         "clsid": "{DB434044-F5D0-4F1F-9BA9-B73027E18DD3}",
         "name": "LAU-105 - 2 x AIM-9M Sidewinder IR AAM",
-        "weight": 377.46,
+        "weight": 245.46,
         "settings": weapon_settings_registry["fc240df9"],
     }
     LAU_105___2_x_AIM_9P_Sidewinder_IR_AAM = {
         "clsid": "{3C0745ED-8B0B-42eb-B907-5BD5C1717447}",
         "name": "LAU-105 - 2 x AIM-9P Sidewinder IR AAM",
-        "weight": 355.68,
+        "weight": 223.68,
     }
     LAU_10___4_x_UnGd_Rkts__127_mm_Zuni_Mk__24_Mod__1_HE = {
         "clsid": "{F3EFE0AB-E91A-42D8-9CA2-B63C91ED570A}",
@@ -4774,6 +4785,11 @@ class Weapons:
         "name": "LAU-7 Captive AIM-9M for ACM",
         "weight": 85.73,
     }
+    LAU_7_with_AIM_9B = {
+        "clsid": "{MB339_AIM-9B}",
+        "name": "LAU-7 with AIM-9B",
+        "weight": 114.89,
+    }
     LAU_7_with_AIM_9B_Sidewinder_IR_AAM = {
         "clsid": "{HB_A6E_LAU7_AIM9B}",
         "name": "LAU-7 with AIM-9B Sidewinder IR AAM",
@@ -5004,6 +5020,16 @@ class Weapons:
         "clsid": "{D1744B93-2A8A-4C4D-B004-7A09CD8C8F3F}",
         "name": "Lantirn Target Pod",
         "weight": 200,
+    }
+    LEFT_TIP_TANK_F104 = {
+        "clsid": "LEFT_TIP_TANK_F104",
+        "name": "Tip Fuel Tank (1105 lb usable)",
+        "weight": 605.7,
+    }
+    LEFT_TIP_TANK_F104_EMPTY = {
+        "clsid": "LEFT_TIP_TANK_F104_EMPTY",
+        "name": "Tip Fuel Tank (1105 lb usable) [Empty]",
+        "weight": 104.5,
     }
     LR_25___25_x_UnGd_Rkts__50_mm_ARF_8_M3_API = {
         "clsid": "{LR25_ARF8M3_API}",
@@ -5796,25 +5822,25 @@ class Weapons:
     MBD3_U2T_1_with_2_x_BetAB_500___500_kg_Concrete_Piercing_Bomb_LD = {
         "clsid": "{AB_2xBETAB-500_MBD3-U2T}",
         "name": "MBD3-U2T-1 with 2 x BetAB-500 - 500 kg Concrete Piercing Bomb LD",
-        "weight": 1007,
+        "weight": 1092,
         "settings": weapon_settings_registry["e61b3f21"],
     }
     MBD3_U2T_1_with_2_x_FAB_250M_62___250_kg_GP_Bomb_LD = {
         "clsid": "{AB_2xFAB-250-M62_MBD3-U2T}",
         "name": "MBD3-U2T-1 with 2 x FAB-250M-62 - 250 kg GP Bomb LD",
-        "weight": 509,
+        "weight": 594,
         "settings": weapon_settings_registry["8045551b"],
     }
     MBD3_U2T_1_with_2_x_FAB_500M_62___500_kg_GP_Bomb_LD = {
         "clsid": "{AB_2xFAB-500_MBD3-U2T}",
         "name": "MBD3-U2T-1 with 2 x FAB-500M-62 - 500 kg GP Bomb LD",
-        "weight": 1095,
+        "weight": 1138,
         "settings": weapon_settings_registry["8045551b"],
     }
     MBD3_U2T_1_with_2_x_OFAB_250_270___250_kg_GP_Bomb_LD = {
         "clsid": "{AB_2xFAB-250_MBD3-U2T}",
         "name": "MBD3-U2T-1 with 2 x OFAB-250-270 - 250 kg GP Bomb LD",
-        "weight": 587,
+        "weight": 672,
         "settings": weapon_settings_registry["770158f1"],
     }
     MBD3_U2T_with_2_x_FAB_1500_M_54___1500kg_GP_Bombs_LD = {
@@ -6004,6 +6030,16 @@ class Weapons:
         "clsid": "{B1EF6B0E-3D91-4047-A7A5-A99E7D8B4A8B}",
         "name": "Mercury LLTV Pod",
         "weight": 230,
+    }
+    MG_42_59 = {
+        "clsid": "{CH47_STBD_MG42_59}",
+        "name": "MG 42/59",
+        "weight": 150.4,
+    }
+    MG_42_59_ = {
+        "clsid": "{CH47_AFT_MG42_59}",
+        "name": "MG 42/59",
+        "weight": 150.4,
     }
     MICA_IR = {
         "clsid": "{0DA03783-61E4-40B2-8FAE-6AEE0A5C5AAE}",
@@ -6434,7 +6470,7 @@ class Weapons:
     OFAB_250_270___250_kg_GP_Bomb_LD_ = {
         "clsid": "{AB_FAB-250_BDZ-UMK2-B}",
         "name": "OFAB-250-270 - 250 kg GP Bomb LD",
-        "weight": 321,
+        "weight": 326,
         "settings": weapon_settings_registry["770158f1"],
     }
     OH58D_AGM_114_L = {
@@ -6622,6 +6658,16 @@ class Weapons:
         "name": "RPL201 Pylon Fuel Tank (2310 l usable) [Empty]",
         "weight": 265,
     }
+    PYLON_TANK_F104 = {
+        "clsid": "PYLON_TANK_F104",
+        "name": "Underwing Fuel Tank (1267 lb usable)",
+        "weight": 655.4,
+    }
+    PYLON_TANK_F104_EMPTY = {
+        "clsid": "PYLON_TANK_F104_EMPTY",
+        "name": "Underwing Fuel Tank (1267 lb usable) [Empty]",
+        "weight": 80.9,
+    }
     P_50T___50kg_Practice_Bomb_LD = {
         "clsid": "{P-50T}",
         "name": "P-50T - 50kg Practice Bomb LD",
@@ -6650,13 +6696,13 @@ class Weapons:
     RBK_250_275___150_x_AO_1SCh__250kg_CBU_HE_Frag = {
         "clsid": "{RBK_250_275_AO_1SCH}",
         "name": "RBK-250-275 - 150 x AO-1SCh, 250kg CBU HE/Frag",
-        "weight": 244.6,
+        "weight": 273,
         "settings": weapon_settings_registry["73f4b923"],
     }
     RBK_250_275___150_x_AO_1SCh__250kg_CBU_HE_Frag_ = {
         "clsid": "{AB_RBK-250-275_BDZ-UMK2-B}",
         "name": "RBK-250-275 - 150 x AO-1SCh, 250kg CBU HE/Frag",
-        "weight": 299.6,
+        "weight": 333,
         "settings": weapon_settings_registry["73f4b923"],
     }
     RBK_250___42_x_PTAB_2_5M__250kg_CBU_Medium_HEAT_AP = {
@@ -6668,7 +6714,7 @@ class Weapons:
     RBK_250___42_x_PTAB_2_5M__250kg_CBU_Medium_HEAT_AP_ = {
         "clsid": "{AB_RBK-250_BDZ-UMK2-B}",
         "name": "RBK-250 - 42 x PTAB-2.5M, 250kg CBU Medium HEAT/AP",
-        "weight": 299.6,
+        "weight": 308,
         "settings": weapon_settings_registry["73f4b923"],
     }
     RBK_500U___126_x_OAB_2_5RT__500kg_CBU_HE_Frag = {
@@ -6686,7 +6732,7 @@ class Weapons:
     RBK_500_255___30_x_PTAB_10_5__500kg_CBU_Heavy_HEAT_AP_ = {
         "clsid": "{AB_RBK-500-255-PTAB-10-5_BDZ-UMK2-B}",
         "name": "RBK-500-255 - 30 x PTAB-10-5, 500kg CBU Heavy HEAT/AP",
-        "weight": 308,
+        "weight": 313,
         "settings": weapon_settings_registry["73f4b923"],
     }
     RBK_500___268_x_PTAB_1M__500kg_CBU_Light_HEAT_AP = {
@@ -6698,7 +6744,7 @@ class Weapons:
     RBK_500___268_x_PTAB_1M__500kg_CBU_Light_HEAT_AP_ = {
         "clsid": "{AB_RBK-500-PTAB-1M_BDZ-UMK2-B}",
         "name": "RBK-500 - 268 x PTAB-1M, 500kg CBU Light HEAT/AP",
-        "weight": 482,
+        "weight": 487,
         "settings": weapon_settings_registry["73f4b923"],
     }
     RB_04E = {
@@ -6760,6 +6806,16 @@ class Weapons:
         "clsid": "{RB75T}",
         "name": "Rb-75T (AGM-65A Maverick) (TV ASM Lg HE Whd)",
         "weight": 332.6,
+    }
+    RIGHT_TIP_TANK_F104 = {
+        "clsid": "RIGHT_TIP_TANK_F104",
+        "name": "Tip Fuel Tank (1105 lb usable)",
+        "weight": 605.7,
+    }
+    RIGHT_TIP_TANK_F104_EMPTY = {
+        "clsid": "RIGHT_TIP_TANK_F104_EMPTY",
+        "name": "Tip Fuel Tank (1105 lb usable) [Empty]",
+        "weight": 104.5,
     }
     RKL609_ECM_Pod__Left_ = {
         "clsid": "{RKL609_L}",
@@ -6861,7 +6917,7 @@ class Weapons:
     R_27ER__AA_10_Alamo_C____Semi_Act_Extended_Range_ = {
         "clsid": "{MISSILE_R-27ER_APU-470}",
         "name": "R-27ER (AA-10 Alamo C) - Semi-Act Extended Range",
-        "weight": 421,
+        "weight": 426,
     }
     R_27ET__AA_10_Alamo_D____IR_Extended_Range = {
         "clsid": "{B79C379A-9E87-4E50-A1EE-7F7E29C2E87A}",
@@ -6871,7 +6927,7 @@ class Weapons:
     R_27ET__AA_10_Alamo_D____IR_Extended_Range_ = {
         "clsid": "{MISSILE_R-27ET_APU-470}",
         "name": "R-27ET (AA-10 Alamo D) - IR Extended Range",
-        "weight": 413,
+        "weight": 418,
     }
     R_27R__AA_10_Alamo_A____Semi_Act_Rdr = {
         "clsid": "{9B25D316-0434-4954-868F-D51DB1A38DF0}",
@@ -6881,7 +6937,7 @@ class Weapons:
     R_27R__AA_10_Alamo_A____Semi_Act_Rdr_ = {
         "clsid": "{MISSILE_R-27R_APU-470}",
         "name": "R-27R (AA-10 Alamo A) - Semi-Act Rdr",
-        "weight": 323,
+        "weight": 328,
     }
     R_27T__AA_10_Alamo_B____Infra_Red = {
         "clsid": "{88DAC840-9F75-4531-8689-B46E64E42E53}",
@@ -6891,7 +6947,7 @@ class Weapons:
     R_27T__AA_10_Alamo_B____Infra_Red_ = {
         "clsid": "{MISSILE_R-27T_APU-470}",
         "name": "R-27T (AA-10 Alamo B) - Infra Red",
-        "weight": 324,
+        "weight": 329,
     }
     R_33__AA_9_Amos____Semi_Act_Rdr = {
         "clsid": "{F1243568-8EF0-49D4-9CB5-4DA90D92BC1D}",
@@ -6931,7 +6987,7 @@ class Weapons:
     R_60M__AA_8_Aphid_B____IR_AAM_ = {
         "clsid": "{MISSILE_R-60M_APU-60}",
         "name": "R-60M (AA-8 Aphid-B) - IR AAM",
-        "weight": 75.5,
+        "weight": 85.5,
     }
     R_60__AA_8_Aphid____IR_AAM = {
         "clsid": "{R_60}",
@@ -6941,7 +6997,7 @@ class Weapons:
     R_60__AA_8_Aphid____IR_AAM_ = {
         "clsid": "{MISSILE_R-60_APU-60}",
         "name": "R-60 (AA-8 Aphid) - IR AAM",
-        "weight": 75,
+        "weight": 85,
     }
     R_73__AA_11_Archer____Infra_Red = {
         "clsid": "{FBC29BFE-3D24-4C64-B81D-941239D12249}",
@@ -6956,7 +7012,7 @@ class Weapons:
     R_73__AA_11_Archer____Infra_Red__ = {
         "clsid": "{MISSILE_R-73_APU-73}",
         "name": "R-73 (AA-11 Archer) - Infra Red",
-        "weight": 161,
+        "weight": 171,
     }
     R_77__AA_12_Adder____Active_Rdr = {
         "clsid": "{B4C01D60-A8A3-4237-BD72-CA7655BC0FE9}",
@@ -7201,7 +7257,7 @@ class Weapons:
     Smoke_Generator___blue__ = {
         "clsid": "{SmokeGenerator_R73-Blue_APU-73}",
         "name": "Smoke Generator - blue",
-        "weight": 271,
+        "weight": 281,
     }
     Smoke_Generator___green = {
         "clsid": "{D3F65166-1AB8-490f-AF2F-2FB6E22568B2}",
@@ -7216,7 +7272,7 @@ class Weapons:
     Smoke_Generator___green__ = {
         "clsid": "{SmokeGenerator_R73-Green_APU-73}",
         "name": "Smoke Generator - green",
-        "weight": 271,
+        "weight": 281,
     }
     Smoke_Generator___orange = {
         "clsid": "{D3F65166-1AB8-490f-AF2F-2FB6E22568B6}",
@@ -7231,7 +7287,7 @@ class Weapons:
     Smoke_Generator___orange__ = {
         "clsid": "{SmokeGenerator_R73-Orange_APU-73}",
         "name": "Smoke Generator - orange",
-        "weight": 271,
+        "weight": 281,
     }
     Smoke_Generator___red = {
         "clsid": "{D3F65166-1AB8-490f-AF2F-2FB6E22568B1}",
@@ -7246,7 +7302,7 @@ class Weapons:
     Smoke_Generator___red__ = {
         "clsid": "{SmokeGenerator_R73-Red_APU-73}",
         "name": "Smoke Generator - red",
-        "weight": 271,
+        "weight": 281,
     }
     Smoke_Generator___white = {
         "clsid": "{D3F65166-1AB8-490f-AF2F-2FB6E22568B4}",
@@ -7261,7 +7317,7 @@ class Weapons:
     Smoke_Generator___white__ = {
         "clsid": "{SmokeGenerator_R73-White_APU-73}",
         "name": "Smoke Generator - white",
-        "weight": 271,
+        "weight": 281,
     }
     Smoke_Generator___yellow = {
         "clsid": "{D3F65166-1AB8-490f-AF2F-2FB6E22568B5}",
@@ -7276,7 +7332,7 @@ class Weapons:
     Smoke_Generator___yellow__ = {
         "clsid": "{SmokeGenerator_R73-Yellow_APU-73}",
         "name": "Smoke Generator - yellow",
-        "weight": 271,
+        "weight": 281,
     }
     Smoke_System_red_colorant = {
         "clsid": "{SMOKE-RED-AVIOJET}",
@@ -7865,6 +7921,11 @@ class Weapons:
         "name": "ZELL Booster",
         "weight": 800,
     }
+    ZELL_ROCKET_F104 = {
+        "clsid": "ZELL_ROCKET_F104",
+        "name": "RS-B 202 solid fuel rocket",
+        "weight": 1900,
+    }
     _100_gal__Drop_Tank = {
         "clsid": "{MOSQUITO_100GAL_SLIPPER_TANK}",
         "name": "100 gal. Drop Tank",
@@ -8118,22 +8179,22 @@ class Weapons:
     _1x_CBU_38_A_x_1x40__40__BLU_49_B_Bomblets__HE__MER_ = {
         "clsid": "{HB_F4E_CBU-38A_MER_1x_Left}",
         "name": "1x CBU-38/A x 1x40 (40) BLU-49/B Bomblets, HE (MER)",
-        "weight": 435.911672,
+        "weight": 410.51052,
     }
     _1x_CBU_38_A_x_1x40__40__BLU_49_B_Bomblets__HE__MER__ = {
         "clsid": "{HB_F4E_CBU-38A_MER_1x_Right}",
         "name": "1x CBU-38/A x 1x40 (40) BLU-49/B Bomblets, HE (MER)",
-        "weight": 435.911672,
+        "weight": 410.51052,
     }
     _1x_CBU_38_A_x_1x40__40__BLU_49_B_Bomblets__HE__TER_ = {
         "clsid": "{HB_F4E_CBU-38A_1x}",
         "name": "1x CBU-38/A x 1x40 (40) BLU-49/B Bomblets, HE (TER)",
-        "weight": 464.111672,
+        "weight": 438.71052,
     }
     _1x_CBU_38_A_x_1x40__40__BLU_49_B_Bomblets__HE__TER__Alternate = {
         "clsid": "{HB_F4E_CBU-38A_1x_Alt}",
         "name": "1x CBU-38/A x 1x40 (40) BLU-49/B Bomblets, HE (TER) Alternate",
-        "weight": 464.111672,
+        "weight": 438.71052,
     }
     _1x_CBU_52B___220_x_HE_Frag_bomblets__TER_ = {
         "clsid": "{GD_F100_TER_CBU-52_x1}",
@@ -8702,27 +8763,27 @@ class Weapons:
     _2x_CBU_38_A_x_1x40__40__BLU_49_B_Bomblets__HE__MER_ = {
         "clsid": "{HB_F4E_CBU-38A_MER_2x_Left}",
         "name": "2x CBU-38/A x 1x40 (40) BLU-49/B Bomblets, HE (MER)",
-        "weight": 772.023344,
+        "weight": 721.22104,
     }
     _2x_CBU_38_A_x_1x40__40__BLU_49_B_Bomblets__HE__MER__ = {
         "clsid": "{HB_F4E_CBU-38A_MER_2x_Center}",
         "name": "2x CBU-38/A x 1x40 (40) BLU-49/B Bomblets, HE (MER)",
-        "weight": 772.023344,
+        "weight": 721.22104,
     }
     _2x_CBU_38_A_x_1x40__40__BLU_49_B_Bomblets__HE__MER__Opposed = {
         "clsid": "{HB_F4E_CBU-38A_MER_2x_Center_Opposed}",
         "name": "2x CBU-38/A x 1x40 (40) BLU-49/B Bomblets, HE (MER) Opposed",
-        "weight": 772.023344,
+        "weight": 721.22104,
     }
     _2x_CBU_38_A_x_1x40__40__BLU_49_B_Bomblets__HE__MER___ = {
         "clsid": "{HB_F4E_CBU-38A_MER_2x_Right}",
         "name": "2x CBU-38/A x 1x40 (40) BLU-49/B Bomblets, HE (MER)",
-        "weight": 772.023344,
+        "weight": 721.22104,
     }
     _2x_CBU_38_A_x_1x40__40__BLU_49_B_Bomblets__HE__TER_ = {
         "clsid": "{HB_F4E_CBU-38A_2x}",
         "name": "2x CBU-38/A x 1x40 (40) BLU-49/B Bomblets, HE (TER)",
-        "weight": 800.223344,
+        "weight": 749.42104,
     }
     _2x_CBU_52B___220_x_HE_Frag_bomblets__TER_ = {
         "clsid": "{GD_F100_TER_CBU-52_x2}",
@@ -10086,22 +10147,22 @@ class Weapons:
     _3x_CBU_38_A_x_1x40__40__BLU_49_B_Bomblets__HE__MER_ = {
         "clsid": "{HB_F4E_CBU-38A_MER_3x_Left}",
         "name": "3x CBU-38/A x 1x40 (40) BLU-49/B Bomblets, HE (MER)",
-        "weight": 1108.135016,
+        "weight": 1031.93156,
     }
     _3x_CBU_38_A_x_1x40__40__BLU_49_B_Bomblets__HE__MER__ = {
         "clsid": "{HB_F4E_CBU-38A_MER_3x_Center}",
         "name": "3x CBU-38/A x 1x40 (40) BLU-49/B Bomblets, HE (MER)",
-        "weight": 1108.135016,
+        "weight": 1031.93156,
     }
     _3x_CBU_38_A_x_1x40__40__BLU_49_B_Bomblets__HE__MER___ = {
         "clsid": "{HB_F4E_CBU-38A_MER_3x_Right}",
         "name": "3x CBU-38/A x 1x40 (40) BLU-49/B Bomblets, HE (MER)",
-        "weight": 1108.135016,
+        "weight": 1031.93156,
     }
     _3x_CBU_38_A_x_1x40__40__BLU_49_B_Bomblets__HE__TER_ = {
         "clsid": "{HB_F4E_CBU-38A_3x}",
         "name": "3x CBU-38/A x 1x40 (40) BLU-49/B Bomblets, HE (TER)",
-        "weight": 1136.335016,
+        "weight": 1060.13156,
     }
     _3x_CBU_52B___220_x_HE_Frag_bomblets__MER_ = {
         "clsid": "{HB_F4E_CBU-52B_MER_3x_Left}",
@@ -10590,17 +10651,17 @@ class Weapons:
     _4x_CBU_38_A_x_1x40__40__BLU_49_B_Bomblets__HE__MER_ = {
         "clsid": "{HB_F4E_CBU-38A_MER_4x_Left}",
         "name": "4x CBU-38/A x 1x40 (40) BLU-49/B Bomblets, HE (MER)",
-        "weight": 1444.246688,
+        "weight": 1342.64208,
     }
     _4x_CBU_38_A_x_1x40__40__BLU_49_B_Bomblets__HE__MER__ = {
         "clsid": "{HB_F4E_CBU-38A_MER_4x_Center}",
         "name": "4x CBU-38/A x 1x40 (40) BLU-49/B Bomblets, HE (MER)",
-        "weight": 1444.246688,
+        "weight": 1342.64208,
     }
     _4x_CBU_38_A_x_1x40__40__BLU_49_B_Bomblets__HE__MER___ = {
         "clsid": "{HB_F4E_CBU-38A_MER_4x_Right}",
         "name": "4x CBU-38/A x 1x40 (40) BLU-49/B Bomblets, HE (MER)",
-        "weight": 1444.246688,
+        "weight": 1342.64208,
     }
     _4x_CBU_52B___220_x_HE_Frag_bomblets__MER_ = {
         "clsid": "{HB_F4E_CBU-52B_MER_6x}",
@@ -11236,6 +11297,12 @@ class Weapons:
         "weight": 219,
         "settings": weapon_settings_registry["905ae409"],
     }
+    _Special_Weapons_Adapter__AGM_45B_Shrike_ARM__LAU_34_ = {
+        "clsid": "{LAU_34_AGM_45B_SWA}",
+        "name": "(Special Weapons Adapter) AGM-45B Shrike ARM (LAU-34)",
+        "weight": 224,
+        "settings": weapon_settings_registry["905ae409"],
+    }
     _Special_Weapons_Adapter__AGM_65A___Maverick_A__TV_Guided___LAU_117__Special_Weapons_Adapter__ = {
         "clsid": "{HB_F4E_AGM-65A_LAU117_SWA}",
         "name": "(Special Weapons Adapter) AGM-65A - Maverick A (TV Guided) (LAU-117)(Special Weapons Adapter) ",
@@ -11353,6 +11420,7 @@ weapon_ids = {
     "{AGM_45A}": Weapons.AGM_45A_Shrike_ARM,
     "{LAU_34_AGM_45A}": Weapons.AGM_45A_Shrike_ARM__LAU_34_,
     "{AGM_45B}": Weapons.AGM_45B_Shrike_ARM,
+    "{LAU_34_AGM_45B}": Weapons.AGM_45B_Shrike_ARM__LAU_34_,
     "{C40A1E3A-DD05-40D9-85A4-217729E37FAE}": Weapons.AGM_62_Walleye_II___Guided_Weapon_Mk_5__TV_Guided_,
     "{AGM_62_I}": Weapons.AGM_62_Walleye_I___Guided_Weapon_Mk_1__TV_Guided_,
     "{HB_F4E_AGM-65A_LAU117}": Weapons.AGM_65A___Maverick_A__TV_Guided___LAU_117_,
@@ -11708,6 +11776,7 @@ weapon_ids = {
     "B_8V20A_OFP2": Weapons.B_8V20A_OFP2,
     "B_8V20A_OM": Weapons.B_8V20A_OM,
     "{6A4B9E69-64FE-439a-9163-3A87FB6A4D81}": Weapons.B_8V20A___20_x_UnGd_Rkts__80_mm_S_8KOM_HEAT_Frag,
+    "{F14-CATM7F3}": Weapons.CATM_7F_3,
     "CATM-9M": Weapons.CATM_9M,
     "{C130-Cargo-Bay-M4}": Weapons.Cargo_Bay_M4,
     "CBLS-200": Weapons.CBLS_200,
@@ -12239,6 +12308,7 @@ weapon_ids = {
     "{LAU-7 wtip - TCTS L}": Weapons.LAU_7_AN_ASQ_T50_TCTS_Pod___ACMI_Pod_,
     "{LAU-7 wtip - TCTS R}": Weapons.LAU_7_AN_ASQ_T50_TCTS_Pod___ACMI_Pod__,
     "{LAU-7 wtip - CATM-9M}": Weapons.LAU_7_Captive_AIM_9M_for_ACM,
+    "{MB339_AIM-9B}": Weapons.LAU_7_with_AIM_9B,
     "{HB_A6E_LAU7_AIM9B}": Weapons.LAU_7_with_AIM_9B_Sidewinder_IR_AAM,
     "{MB339_AIM-9J}": Weapons.LAU_7_with_AIM_9J,
     "{MB339_AIM-9L}": Weapons.LAU_7_with_AIM_9L,
@@ -12284,6 +12354,8 @@ weapon_ids = {
     "{907D835F-E650-4154-BAFD-C656882555C0}": Weapons.LAU_88___3_x_AGM_65K___Maverick_K__CCD_Imp_ASM_,
     "{CAAC1CFD-6745-416B-AFA4-CB57414856D0}": Weapons.Lantirn_F_16,
     "{D1744B93-2A8A-4C4D-B004-7A09CD8C8F3F}": Weapons.Lantirn_Target_Pod,
+    "LEFT_TIP_TANK_F104": Weapons.LEFT_TIP_TANK_F104,
+    "LEFT_TIP_TANK_F104_EMPTY": Weapons.LEFT_TIP_TANK_F104_EMPTY,
     "{LR25_ARF8M3_API}": Weapons.LR_25___25_x_UnGd_Rkts__50_mm_ARF_8_M3_API,
     "{LR25_ARF8M3_HEI}": Weapons.LR_25___25_x_UnGd_Rkts__50_mm_ARF_8_M3_HEI_Heavy,
     "{LR25_ARF8M3_TPSM}": Weapons.LR_25___25_x_UnGd_Rkts__50_mm_ARF_8_M3_TP_SM,
@@ -12472,6 +12544,8 @@ weapon_ids = {
     "{3C7CD675-7D39-41C5-8735-0F4F537818A8}": Weapons.MER6_with_6_x_Mk_20_Rockeye___490lbs_CBUs__247_x_HEAT_Bomblets,
     "{1C97B4A0-AA3B-43A8-8EE7-D11071457185}": Weapons.MER6_with_6_x_Mk_82___500lb_GP_Bombs_LD,
     "{B1EF6B0E-3D91-4047-A7A5-A99E7D8B4A8B}": Weapons.Mercury_LLTV_Pod,
+    "{CH47_STBD_MG42_59}": Weapons.MG_42_59,
+    "{CH47_AFT_MG42_59}": Weapons.MG_42_59_,
     "{0DA03783-61E4-40B2-8FAE-6AEE0A5C5AAE}": Weapons.MICA_IR,
     "{6D778860-7BB8-4ACB-9E95-BA772C6BBC2C}": Weapons.MICA_RF,
     "{9M114 Shturm-V-2 Rack}": Weapons.Missile_Launcher_Rack__Empty_,
@@ -12588,6 +12662,8 @@ weapon_ids = {
     "PTB-1200-F1-EMPTY": Weapons.PTB_1200_F1_EMPTY,
     "PTB-580G-F1": Weapons.PTB_580G_F1,
     "PTB-580G-F1-EMPTY": Weapons.PTB_580G_F1_EMPTY,
+    "PYLON_TANK_F104": Weapons.PYLON_TANK_F104,
+    "PYLON_TANK_F104_EMPTY": Weapons.PYLON_TANK_F104_EMPTY,
     "{P-50T}": Weapons.P_50T___50kg_Practice_Bomb_LD,
     "{R530F_EM}": Weapons.R530F_EM,
     "{R530F_IR}": Weapons.R530F_IR,
@@ -12614,6 +12690,8 @@ weapon_ids = {
     "{RB75}": Weapons.Rb_75A__AGM_65A_Maverick___TV_ASM_,
     "{RB75B}": Weapons.Rb_75B__AGM_65B_Maverick___TV_ASM_,
     "{RB75T}": Weapons.Rb_75T__AGM_65A_Maverick___TV_ASM_Lg_HE_Whd_,
+    "RIGHT_TIP_TANK_F104": Weapons.RIGHT_TIP_TANK_F104,
+    "RIGHT_TIP_TANK_F104_EMPTY": Weapons.RIGHT_TIP_TANK_F104_EMPTY,
     "{RKL609_L}": Weapons.RKL609_ECM_Pod__Left_,
     "{RKL609_R}": Weapons.RKL609_ECM_Pod__Right_,
     "{RN-24}": Weapons.RN_24___470kg__nuclear_bomb__free_fall,
@@ -12827,6 +12905,7 @@ weapon_ids = {
     "{YJ_83K}": Weapons.YJ_83K,
     "{Yu_6}": Weapons.YU_6,
     "{GD_F100_ZELL}": Weapons.ZELL_Booster,
+    "ZELL_ROCKET_F104": Weapons.ZELL_ROCKET_F104,
     "{MOSQUITO_100GAL_SLIPPER_TANK}": Weapons._100_gal__Drop_Tank,
     "{US_108GAL_PAPER_FUEL_TANK}": Weapons._108_US_gal__Paper_Fuel_Tank,
     "{JU88A4TORP_10xSC50_on_InvCountedAttachmentPoints}": Weapons._10_x_SC_50___50kg_GP_Bomb_LD,
@@ -13449,6 +13528,7 @@ weapon_ids = {
     "{AGM_12B_SWA}": Weapons._Special_Weapons_Adapter__AGM_12B_Bullpup_MCLOS_ASM__LAU_34_,
     "{AGM_12C_SWA}": Weapons._Special_Weapons_Adapter__AGM_12C_Bullpup_MCLOS_ASM,
     "{LAU_34_AGM_45A_SWA}": Weapons._Special_Weapons_Adapter__AGM_45A_Shrike_ARM__LAU_34_,
+    "{LAU_34_AGM_45B_SWA}": Weapons._Special_Weapons_Adapter__AGM_45B_Shrike_ARM__LAU_34_,
     "{HB_F4E_AGM-65A_LAU117_SWA}": Weapons._Special_Weapons_Adapter__AGM_65A___Maverick_A__TV_Guided___LAU_117__Special_Weapons_Adapter__,
     "{HB_F4E_AGM-65B_LAU117_SWA}": Weapons._Special_Weapons_Adapter__AGM_65B___Maverick_B__TV_Guided___LAU_117__Special_Weapons_Adapter__,
     "{HB_F4E_AGM-65D_LAU117_SWA}": Weapons._Special_Weapons_Adapter__AGM_65D___Maverick_D__IIR_ASM___LAU_117__Special_Weapons_Adapter__,
